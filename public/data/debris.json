@@ -1,154 +1,154 @@
 [
   {
-    "id": "code_driven_ai_illustration",
+    "id": "code_driven_illustration",
     "category": "STR_ART",
-    "headline": "Code-driven AI illustrations challenge image-model workflows",
-    "summary": "Code-defined illustrations offer editable geometry and repeatable structure instead of fragile prompt-based image iteration. This points toward AI as a programmable design collaborator, especially for diagrams, interfaces, and generative visual systems.",
-    "url": "https://simonwillison.net/2026/Nov/28/",
+    "headline": "Code-Driven Illustrations Challenge Image Models",
+    "summary": "Frontier language models can now generate editable SVG, HTML, Canvas, and other programmatic visual artifacts instead of flat bitmap images. This shifts AI-assisted design toward structured, inspectable, and iteratively editable outputs that fit professional workflows.",
+    "url": "https://simonwillison.net/2026/Nov/29/code-driven-illustrations/",
+    "relevance": 96
+  },
+  {
+    "id": "kakapo_recovery_svg_poster",
+    "category": "STR_ART",
+    "headline": "AI Designs a Kakapo Conservation Poster as SVG",
+    "summary": "An iterative AI workflow produced a 1970s-inspired conservation poster through generated SVG code. The experiment highlights both the creative potential of code-based art direction and the need for human visual inspection when models cannot render their own output.",
+    "url": "https://phygineer.com/ai/ai-news/ai-news-november-29-2026/",
     "relevance": 91
   },
   {
-    "id": "archives_as_generative_material",
+    "id": "editable_ai_visual_systems",
     "category": "STR_ART",
-    "headline": "ARCHAIVE asks artists to remix cultural archives with AI",
-    "summary": "The ARCHAIVE open call explores how generative AI can reactivate media-art archives while confronting historical gaps and contradictions. It matters because the archive becomes an active creative interface rather than a passive repository.",
-    "url": "https://www.meetcenter.it/en/event/archaive-international-open-call-for-artists/",
+    "headline": "Generative Design Moves From Pixels Toward Systems",
+    "summary": "Code-defined visuals preserve layers, geometry, typography, and editability across formats such as SVG, HTML, Blender scripts, and WebGPU. This suggests a more durable model of AI creativity in which the artifact is a design system rather than a single rendered image.",
+    "url": "https://aiweekly.co/alerts/willison-code-driven-illustrations-beat-nano-banana-output",
+    "relevance": 94
+  },
+  {
+    "id": "llm_visual_reasoning_design",
+    "category": "CX_UX",
+    "headline": "Language Models Become More Capable Design Prototypers",
+    "summary": "Recent frontier models increasingly combine visual reasoning with code generation to create posters, presentations, and website layouts. The convergence could make interaction design more conversational while retaining the precision of source-based prototypes.",
+    "url": "https://www.my2cents.ai/news/2026-11-29/",
     "relevance": 89
   },
   {
-    "id": "generative_spark_ai_for_good",
-    "category": "STR_ART",
-    "headline": "Student artists use generative media to explore public-good problems",
-    "summary": "Generative Spark 2.0 combines visual storytelling, experimental media, and collaborative student projects. Its significance lies in framing AI creativity as civic experimentation rather than merely asset production.",
-    "url": "https://calendar.ohio.edu/event/generative-spark-20-ai-for-good",
-    "relevance": 84
-  },
-  {
-    "id": "originality_after_generation",
-    "category": "META",
-    "headline": "Generative design forces a new definition of originality",
-    "summary": "The expanding use of controllable image and design models is shifting creative value from manual execution toward direction, selection, and systems thinking. That change raises questions about authorship, taste, and what counts as an original act.",
-    "url": "https://globalviewsworld.com/ai-art-and-design-2026-reshapes-creative-originality/",
-    "relevance": 82
-  },
-  {
-    "id": "ai_contemporary_art_market",
-    "category": "META",
-    "headline": "AI-generated art destabilizes contemporary art-market categories",
-    "summary": "AI is entering painting, sculpture, immersive installation, and virtual exhibition practices at the same time. The resulting shift challenges established distinctions between artwork, process, tool, and collectible object.",
-    "url": "https://artdaily.cc/news/195853/AI-Generated-Art-Is-Reshaping-the-Global-Contemporary-Art-Market-in-2026",
-    "relevance": 78
-  },
-  {
-    "id": "creative_coding_vibe_jam",
-    "category": "STR_ART",
-    "headline": "Creative coders turn AI into a rapid prototyping partner",
-    "summary": "The meetup’s show-and-tell and Vibe Jam format emphasizes making, iteration, and public critique. It reflects a growing creative practice in which AI compresses the distance between speculative idea and working artifact.",
-    "url": "https://offbeat.amsterdam/event/creative-coding-meetup-ai-creative-work-vibe-jam",
-    "relevance": 76
-  },
-  {
-    "id": "ai_music_creative_process",
-    "category": "SONIC",
-    "headline": "AI music research focuses on process, not just generated tracks",
-    "summary": "The AI Music Lab conference examines generative models, lyrics, sound design, and new musical interfaces. Its focus on creative and aesthetic processes is more consequential than treating AI as an automated composition button.",
-    "url": "https://www.uax.com/en/faculties-and-centres/ai-music-lab",
+    "id": "claude_code_design_systems",
+    "category": "CX_UX",
+    "headline": "AI-Generated Interfaces Are Becoming Design Systems",
+    "summary": "Code-first AI workflows are extending beyond isolated mockups into presentations and website structures. The important shift for UX is from generating screens to generating reusable components and coherent interaction rules.",
+    "url": "https://phygineer.com/ai/ai-news/ai-news-november-29-2026/",
     "relevance": 88
   },
   {
-    "id": "machine_learning_digital_instruments",
-    "category": "SONIC",
-    "headline": "Machine learning is reshaping the design of digital instruments",
-    "summary": "Research into new interfaces and digital instrument-making suggests that AI can become part of performance ergonomics, expressivity, and physical interaction. This opens a design space beyond imitation of existing instruments.",
-    "url": "https://www.uax.com/en/faculties-and-centres/ai-music-lab",
-    "relevance": 87
-  },
-  {
-    "id": "ai_immersive_sound_design",
-    "category": "SONIC",
-    "headline": "Generative sound design moves deeper into immersive media",
-    "summary": "AI-assisted sound design for audiovisual and immersive environments is emerging as a distinct creative discipline. The key opportunity is adaptive sonic world-building, where sound responds to space, narrative, and audience behavior.",
-    "url": "https://www.uax.com/en/faculties-and-centres/ai-music-lab",
-    "relevance": 85
-  },
-  {
-    "id": "ai_as_artistic_collaborator",
-    "category": "META",
-    "headline": "Artists increasingly treat AI as a collaborator with agency",
-    "summary": "Current artistic practice frames AI as a system capable of producing unexpected outputs rather than simply following instructions. This reframes creativity as negotiation among intention, model behavior, curation, and surprise.",
-    "url": "https://www.latamarte.com/en/articles/Kuwn/",
-    "relevance": 80
-  },
-  {
-    "id": "ai_public_good_exhibition",
-    "category": "META",
-    "headline": "AI art exhibitions connect imagination with social responsibility",
-    "summary": "The Generative Spark exhibition pairs experimental media with questions of belonging, responsibility, and real-world impact. It offers a model for presenting generative work through social purpose rather than technical novelty alone.",
-    "url": "https://calendar.ohio.edu/event/generative-spark-20-ai-for-good",
-    "relevance": 81
-  },
-  {
-    "id": "transdisciplinary_responsible_ai",
-    "category": "META",
-    "headline": "A student movement links AI creativity with belonging",
-    "summary": "TrAibe positions responsible AI as a transdisciplinary creative practice involving imagination, collaboration, and belonging. That combination is valuable for design systems because it treats participation and culture as core technical concerns.",
-    "url": "https://calendar.ohio.edu/event/generative-spark-20-ai-for-good",
-    "relevance": 79
-  },
-  {
-    "id": "editable_visual_reasoning",
+    "id": "self_rendering_gap",
     "category": "CX_UX",
-    "headline": "Visual reasoning models may make design outputs more editable",
-    "summary": "Code-based image generation enables designers to inspect and modify the underlying representation rather than repeatedly regenerate opaque pixels. This could improve handoff, accessibility, responsiveness, and long-term maintainability.",
-    "url": "https://simonwillison.net/2026/Nov/28/",
+    "headline": "The Self-Rendering Gap Exposes a New UX Problem",
+    "summary": "When an AI system generates SVG or interface code without seeing the rendered result, it cannot reliably catch layout and visual errors. This creates a design challenge around feedback loops, multimodal verification, and human-in-the-loop quality control.",
+    "url": "https://phygineer.com/ai/ai-news/ai-news-november-29-2026/",
+    "relevance": 93
+  },
+  {
+    "id": "programmatic_creative_workflows",
+    "category": "STR_ART",
+    "headline": "Programmatic Art Offers a More Durable AI Workflow",
+    "summary": "Structured outputs avoid common image-model problems such as inconsistent text, visual drift, and non-editable layers. For designers, the approach connects generative AI with established practices in vector illustration, motion graphics, and computational design.",
+    "url": "https://www.thetokentimes.io/topic/media",
     "relevance": 90
   },
   {
-    "id": "ai_design_cycle_compression",
+    "id": "image_to_video_transfer",
+    "category": "STR_ART",
+    "headline": "Image Editors Are Being Recast as Video Editors",
+    "summary": "A reported image-to-video transfer approach trains video systems through image-editing capabilities, enabling new transformations from still images and concept art. The technique points toward more controllable animation workflows for visual artists.",
+    "url": "https://www.thetokentimes.io/topic/media",
+    "relevance": 87
+  },
+  {
+    "id": "still_image_motion_generation",
+    "category": "STR_ART",
+    "headline": "AI Turns Still Concept Art Into Adjustable Motion",
+    "summary": "New generative-media workflows animate photographs and concept art with controls over motion and frame behavior. This matters because it gives designers a bridge from static ideation to short-form cinematic prototyping without rebuilding scenes from scratch.",
+    "url": "https://www.thetokentimes.io/topic/media",
+    "relevance": 84
+  },
+  {
+    "id": "hugging_face_3d_asset_gallery",
+    "category": "STR_ART",
+    "headline": "Open 3D Asset Sharing Gains an AI-Native Layer",
+    "summary": "Hugging Face is reported to support automatic galleries for formats including GLB, PLY, STL, and point-cloud assets. Turning model files into immediately viewable collections could improve collaboration between generative artists, researchers, and spatial designers.",
+    "url": "https://danbgoldman.substack.com/p/last-week-in-generative-media-113026",
+    "relevance": 82
+  },
+  {
+    "id": "ai_visual_effects_education",
     "category": "CX_UX",
-    "headline": "Generative tools compress concept development into rapid iterations",
-    "summary": "Controllable generative systems are being used to accelerate visual concept exploration and asset development. The UX implication is a shift from producing one polished direction to managing larger, more diverse design possibility spaces.",
-    "url": "https://globalviewsworld.com/ai-art-and-design-2026-reshapes-creative-originality/",
-    "relevance": 77
-  },
-  {
-    "id": "ai_as_interaction_material",
-    "category": "CX_UX",
-    "headline": "AI becomes an interaction material, not merely a hidden feature",
-    "summary": "Creative coding experiments expose the model as part of the making process through prompts, generated code, iteration, and critique. This suggests new UX patterns for transparency, reversibility, authorship, and collaborative control.",
-    "url": "https://offbeat.amsterdam/event/creative-coding-meetup-ai-creative-work-vibe-jam",
-    "relevance": 83
-  },
-  {
-    "id": "archive_ai_dialogue",
-    "category": "CX_UX",
-    "headline": "Generative archives could turn cultural collections into dialogues",
-    "summary": "ARCHAIVE’s premise treats historical media collections as material for interactive reinterpretation. For experience design, this points toward interfaces that let users navigate provenance, uncertainty, and transformation instead of consuming static exhibits.",
-    "url": "https://www.meetcenter.it/en/event/archaive-international-open-call-for-artists/",
-    "relevance": 86
-  },
-  {
-    "id": "ai_sound_interface_ecologies",
-    "category": "SONIC",
-    "headline": "New AI instruments could expand how musical intent is expressed",
-    "summary": "Machine-learning interfaces invite alternative mappings between gesture, intention, and sound. Rather than reproducing keyboard or grid conventions, they could support continuous, embodied, and adaptive musical interaction.",
-    "url": "https://www.uax.com/en/faculties-and-centres/ai-music-lab",
-    "relevance": 88
-  },
-  {
-    "id": "creative_agency_after_models",
-    "category": "META",
-    "headline": "Human creative agency shifts toward framing and judgment",
-    "summary": "As models produce increasingly polished visual and sonic material, human contribution becomes more concentrated in framing problems, setting constraints, selecting outcomes, and assigning meaning. The development challenges traditional authorship without eliminating creative responsibility.",
-    "url": "https://globalviewsworld.com/ai-art-and-design-2026-reshapes-creative-originality/",
+    "headline": "Generative AI Reshapes How Visual Effects Are Taught",
+    "summary": "Research on integrating generative AI into university visual-effects courses raises questions about assessment, pedagogy, and institutional support. The design issue is not only tool adoption but how creative competence is evaluated when production becomes partly automated.",
+    "url": "https://danbgoldman.substack.com/p/last-week-in-generative-media-113026",
     "relevance": 85
   },
   {
-    "id": "generative_art_as_social_practice",
+    "id": "ai_film_deaging_workflows",
     "category": "STR_ART",
-    "headline": "Generative art is expanding from images into collective practice",
-    "summary": "Recent exhibitions and creative events emphasize workshops, student collaboration, public critique, and experimental media. This broadens generative art from a model-output category into a participatory design practice.",
-    "url": "https://calendar.ohio.edu/event/generative-spark-20-ai-for-good",
+    "headline": "AI Enters Film Craft Through De-Aging and Continuity",
+    "summary": "David Fincher described using AI-assisted methods for wigs and de-aging in film production. The case is significant because it frames AI as an embedded craft instrument for performance and continuity rather than a replacement for the director’s visual judgment.",
+    "url": "https://dailyainews.ai/episodes/2026-11-29-media/",
     "relevance": 80
+  },
+  {
+    "id": "recompose_camera_angle",
+    "category": "STR_ART",
+    "headline": "Post-Capture Camera Angles Become Generative Variables",
+    "summary": "A reported Samsung feature explores changing a photograph’s apparent angle after capture. Such tools challenge the traditional boundary between photography and 3D scene reconstruction, making viewpoint an editable design parameter.",
+    "url": "https://dailyainews.ai/episodes/2026-11-29-media/",
+    "relevance": 78
+  },
+  {
+    "id": "ai_consciousness_conference",
+    "category": "META",
+    "headline": "Researchers Revisit the Possibility of Artificial Minds",
+    "summary": "Neuroscientists and philosophers are increasingly discussing whether disembodied, mind-like entities could be possible as AI capabilities advance. The debate matters for creative practice because it complicates assumptions about agency, authorship, and the status of machine-generated expression.",
+    "url": "https://www.newscientist.com/article/2600589-ai-is-forcing-researchers-to-confront-the-possibility-of-artificial-minds/",
+    "relevance": 95
+  },
+  {
+    "id": "ai_mind_like_entities",
+    "category": "META",
+    "headline": "Coherent AI Dialogue Reopens Questions of Mind",
+    "summary": "The ability of chatbots to discuss consciousness in apparently original and coherent ways is prompting renewed philosophical scrutiny. The key design implication is that systems may shape human interpretations of intelligence even before their own subjective status is resolved.",
+    "url": "https://www.newscientist.com/article/2600589-ai-is-forcing-researchers-to-confront-the-possibility-of-artificial-minds/",
+    "relevance": 92
+  },
+  {
+    "id": "creativity_without_consciousness",
+    "category": "META",
+    "headline": "Can Creativity Exist Without Artificial Consciousness?",
+    "summary": "A recent philosophical argument distinguishes general creativity from creativity pursued through aesthetic goals. This provides a useful framework for evaluating generative art without assuming that originality, intention, and experience are the same property.",
+    "url": "https://link.springer.com/article/10.1007/s00146-026-02887-0",
+    "relevance": 97
+  },
+  {
+    "id": "outsourced_creative_agency",
+    "category": "META",
+    "headline": "AI May Outsource More Than Human Labor",
+    "summary": "A discussion with Melanie Challenger examines how AI can mediate creativity, judgment, relationships, and agency, while creating an impression of independent intelligence. The perspective is valuable for designers building systems that influence identity and decision-making.",
+    "url": "https://creators.spotify.com/pod/profile/throughconversations/episodes/Melanie-Challenger-on-AI--Consciousness--and-the-Meaning-of-Life-e3s3is7",
+    "relevance": 88
+  },
+  {
+    "id": "borrowed_intelligence",
+    "category": "META",
+    "headline": "AI Creativity Raises the Problem of Borrowed Intelligence",
+    "summary": "The idea of “borrowed intelligence” questions whether AI systems possess agency or mainly reassemble human cultural and creative labor. This is a central issue for authorship, attribution, and the ethics of designing persuasive creative tools.",
+    "url": "https://creators.spotify.com/pod/profile/throughconversations/episodes/Melanie-Challenger-on-AI--Consciousness--and-the-Meaning-of-Life-e3s3is7",
+    "relevance": 90
+  },
+  {
+    "id": "generative_media_legal_harms",
+    "category": "META",
+    "headline": "Generative Media Expands the Ethics of Representation",
+    "summary": "Reports on lawsuits involving AI-generated sexualized images underscore how creative generation can produce serious harms outside conventional media workflows. The issue is directly relevant to designers developing safeguards, consent mechanisms, and provenance systems.",
+    "url": "https://danbgoldman.substack.com/p/last-week-in-generative-media-113026",
+    "relevance": 86
   }
 ]
