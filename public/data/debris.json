@@ -1,154 +1,146 @@
 [
   {
-    "id": "code_driven_illustration",
+    "id": "dataland_plus_ultra_residency",
     "category": "STR_ART",
-    "headline": "Code-Driven Illustrations Challenge Image Models",
-    "summary": "Frontier language models can now generate editable SVG, HTML, Canvas, and other programmatic visual artifacts instead of flat bitmap images. This shifts AI-assisted design toward structured, inspectable, and iteratively editable outputs that fit professional workflows.",
-    "url": "https://simonwillison.net/2026/Nov/29/code-driven-illustrations/",
-    "relevance": 96
-  },
-  {
-    "id": "kakapo_recovery_svg_poster",
-    "category": "STR_ART",
-    "headline": "AI Designs a Kakapo Conservation Poster as SVG",
-    "summary": "An iterative AI workflow produced a 1970s-inspired conservation poster through generated SVG code. The experiment highlights both the creative potential of code-based art direction and the need for human visual inspection when models cannot render their own output.",
-    "url": "https://phygineer.com/ai/ai-news/ai-news-november-29-2026/",
-    "relevance": 91
-  },
-  {
-    "id": "editable_ai_visual_systems",
-    "category": "STR_ART",
-    "headline": "Generative Design Moves From Pixels Toward Systems",
-    "summary": "Code-defined visuals preserve layers, geometry, typography, and editability across formats such as SVG, HTML, Blender scripts, and WebGPU. This suggests a more durable model of AI creativity in which the artifact is a design system rather than a single rendered image.",
-    "url": "https://aiweekly.co/alerts/willison-code-driven-illustrations-beat-nano-banana-output",
+    "headline": "Four Artists Reframe AI Through Dataland Residency",
+    "summary": "The Plus Ultra exhibition presents four artists exploring AI as a medium within creative practice rather than as an automated replacement for authorship. Its residency format foregrounds process, experimentation, and public interpretation—useful models for designing culturally legible AI tools.",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
     "relevance": 94
   },
   {
-    "id": "llm_visual_reasoning_design",
-    "category": "CX_UX",
-    "headline": "Language Models Become More Capable Design Prototypers",
-    "summary": "Recent frontier models increasingly combine visual reasoning with code generation to create posters, presentations, and website layouts. The convergence could make interaction design more conversational while retaining the precision of source-based prototypes.",
-    "url": "https://www.my2cents.ai/news/2026-11-29/",
-    "relevance": 89
+    "id": "zero_10_ai_memory_surveillance",
+    "category": "META",
+    "headline": "Art Basel Links AI to Memory and Surveillance",
+    "summary": "Zero 10’s expanded digital-art program places AI alongside memory, surveillance, and generative image practices. The framing is compelling because it treats AI not merely as a production tool, but as a system that reshapes evidence, recollection, and visual truth.",
+    "url": "https://totheircredit.com/news/2026/12/03/art-basel-miamis-expanded-zero-10/",
+    "relevance": 91
   },
   {
-    "id": "claude_code_design_systems",
-    "category": "CX_UX",
-    "headline": "AI-Generated Interfaces Are Becoming Design Systems",
-    "summary": "Code-first AI workflows are extending beyond isolated mockups into presentations and website structures. The important shift for UX is from generating screens to generating reusable components and coherent interaction rules.",
-    "url": "https://phygineer.com/ai/ai-news/ai-news-november-29-2026/",
-    "relevance": 88
-  },
-  {
-    "id": "self_rendering_gap",
-    "category": "CX_UX",
-    "headline": "The Self-Rendering Gap Exposes a New UX Problem",
-    "summary": "When an AI system generates SVG or interface code without seeing the rendered result, it cannot reliably catch layout and visual errors. This creates a design challenge around feedback loops, multimodal verification, and human-in-the-loop quality control.",
-    "url": "https://phygineer.com/ai/ai-news/ai-news-november-29-2026/",
+    "id": "jon_rafman_fictional_street_view",
+    "category": "STR_ART",
+    "headline": "Generative Models Turn Street View Into Fiction",
+    "summary": "Jon Rafman’s works extend Google Street View imagery into fictional narratives using generative technology. The practice exposes how AI can transform surveillance archives into speculative worlds while complicating the boundary between documentary evidence and invention.",
+    "url": "https://totheircredit.com/news/2026/12/03/art-basel-miamis-expanded-zero-10/",
     "relevance": 93
   },
   {
-    "id": "programmatic_creative_workflows",
-    "category": "STR_ART",
-    "headline": "Programmatic Art Offers a More Durable AI Workflow",
-    "summary": "Structured outputs avoid common image-model problems such as inconsistent text, visual drift, and non-editable layers. For designers, the approach connects generative AI with established practices in vector illustration, motion graphics, and computational design.",
-    "url": "https://www.thetokentimes.io/topic/media",
-    "relevance": 90
-  },
-  {
-    "id": "image_to_video_transfer",
-    "category": "STR_ART",
-    "headline": "Image Editors Are Being Recast as Video Editors",
-    "summary": "A reported image-to-video transfer approach trains video systems through image-editing capabilities, enabling new transformations from still images and concept art. The technique points toward more controllable animation workflows for visual artists.",
-    "url": "https://www.thetokentimes.io/topic/media",
-    "relevance": 87
-  },
-  {
-    "id": "still_image_motion_generation",
-    "category": "STR_ART",
-    "headline": "AI Turns Still Concept Art Into Adjustable Motion",
-    "summary": "New generative-media workflows animate photographs and concept art with controls over motion and frame behavior. This matters because it gives designers a bridge from static ideation to short-form cinematic prototyping without rebuilding scenes from scratch.",
-    "url": "https://www.thetokentimes.io/topic/media",
-    "relevance": 84
-  },
-  {
-    "id": "hugging_face_3d_asset_gallery",
-    "category": "STR_ART",
-    "headline": "Open 3D Asset Sharing Gains an AI-Native Layer",
-    "summary": "Hugging Face is reported to support automatic galleries for formats including GLB, PLY, STL, and point-cloud assets. Turning model files into immediately viewable collections could improve collaboration between generative artists, researchers, and spatial designers.",
-    "url": "https://danbgoldman.substack.com/p/last-week-in-generative-media-113026",
-    "relevance": 82
-  },
-  {
-    "id": "ai_visual_effects_education",
+    "id": "georgia_tech_accessible_ai_design",
     "category": "CX_UX",
-    "headline": "Generative AI Reshapes How Visual Effects Are Taught",
-    "summary": "Research on integrating generative AI into university visual-effects courses raises questions about assessment, pedagogy, and institutional support. The design issue is not only tool adoption but how creative competence is evaluated when production becomes partly automated.",
-    "url": "https://danbgoldman.substack.com/p/last-week-in-generative-media-113026",
-    "relevance": 85
-  },
-  {
-    "id": "ai_film_deaging_workflows",
-    "category": "STR_ART",
-    "headline": "AI Enters Film Craft Through De-Aging and Continuity",
-    "summary": "David Fincher described using AI-assisted methods for wigs and de-aging in film production. The case is significant because it frames AI as an embedded craft instrument for performance and continuity rather than a replacement for the director’s visual judgment.",
-    "url": "https://dailyainews.ai/episodes/2026-11-29-media/",
-    "relevance": 80
-  },
-  {
-    "id": "recompose_camera_angle",
-    "category": "STR_ART",
-    "headline": "Post-Capture Camera Angles Become Generative Variables",
-    "summary": "A reported Samsung feature explores changing a photograph’s apparent angle after capture. Such tools challenge the traditional boundary between photography and 3D scene reconstruction, making viewpoint an editable design parameter.",
-    "url": "https://dailyainews.ai/episodes/2026-11-29-media/",
-    "relevance": 78
-  },
-  {
-    "id": "ai_consciousness_conference",
-    "category": "META",
-    "headline": "Researchers Revisit the Possibility of Artificial Minds",
-    "summary": "Neuroscientists and philosophers are increasingly discussing whether disembodied, mind-like entities could be possible as AI capabilities advance. The debate matters for creative practice because it complicates assumptions about agency, authorship, and the status of machine-generated expression.",
-    "url": "https://www.newscientist.com/article/2600589-ai-is-forcing-researchers-to-confront-the-possibility-of-artificial-minds/",
+    "headline": "Researchers Show How to Design More Accessible AI",
+    "summary": "Georgia Tech researchers present guidance for making AI systems more accessible, addressing a central weakness in current interaction design: systems often assume uniform users, abilities, and communication styles. The work is relevant to inclusive design systems and accessibility-aware AI interfaces.",
+    "url": "https://news.research.gatech.edu/2026/12/03/georgia-tech-researchers-show-how-design-more-accessible-ai",
     "relevance": 95
   },
   {
-    "id": "ai_mind_like_entities",
-    "category": "META",
-    "headline": "Coherent AI Dialogue Reopens Questions of Mind",
-    "summary": "The ability of chatbots to discuss consciousness in apparently original and coherent ways is prompting renewed philosophical scrutiny. The key design implication is that systems may shape human interpretations of intelligence even before their own subjective status is resolved.",
-    "url": "https://www.newscientist.com/article/2600589-ai-is-forcing-researchers-to-confront-the-possibility-of-artificial-minds/",
+    "id": "ux_capability_maturity_ai_era",
+    "category": "CX_UX",
+    "headline": "UX Maturity Models Adapt to the AI Era",
+    "summary": "A systematic review synthesizes UX capability maturity models and proposes a design checklist for next-generation systems. It matters because AI changes UX from designing static interfaces to governing adaptive behavior, evaluation, transparency, and human oversight.",
+    "url": "https://academic.oup.com/iwc/advance-articles",
     "relevance": 92
   },
   {
-    "id": "creativity_without_consciousness",
-    "category": "META",
-    "headline": "Can Creativity Exist Without Artificial Consciousness?",
-    "summary": "A recent philosophical argument distinguishes general creativity from creativity pursued through aesthetic goals. This provides a useful framework for evaluating generative art without assuming that originality, intention, and experience are the same property.",
-    "url": "https://link.springer.com/article/10.1007/s00146-026-02887-0",
-    "relevance": 97
-  },
-  {
-    "id": "outsourced_creative_agency",
-    "category": "META",
-    "headline": "AI May Outsource More Than Human Labor",
-    "summary": "A discussion with Melanie Challenger examines how AI can mediate creativity, judgment, relationships, and agency, while creating an impression of independent intelligence. The perspective is valuable for designers building systems that influence identity and decision-making.",
-    "url": "https://creators.spotify.com/pod/profile/throughconversations/episodes/Melanie-Challenger-on-AI--Consciousness--and-the-Meaning-of-Life-e3s3is7",
-    "relevance": 88
-  },
-  {
-    "id": "borrowed_intelligence",
-    "category": "META",
-    "headline": "AI Creativity Raises the Problem of Borrowed Intelligence",
-    "summary": "The idea of “borrowed intelligence” questions whether AI systems possess agency or mainly reassemble human cultural and creative labor. This is a central issue for authorship, attribution, and the ethics of designing persuasive creative tools.",
-    "url": "https://creators.spotify.com/pod/profile/throughconversations/episodes/Melanie-Challenger-on-AI--Consciousness--and-the-Meaning-of-Life-e3s3is7",
+    "id": "multimodal_ui_ux_inspection",
+    "category": "CX_UX",
+    "headline": "Multimodal Models Inspect Web Interfaces Against Guidelines",
+    "summary": "A research framework combines multimodal language models with retrieval-augmented design guidance to inspect web UI and UX on synthetic testbeds. This suggests a practical path toward automated design critique, although validation on real users and production interfaces remains essential.",
+    "url": "https://www.mdpi.com/2076-3417/16/23/11951",
     "relevance": 90
   },
   {
-    "id": "generative_media_legal_harms",
-    "category": "META",
-    "headline": "Generative Media Expands the Ethics of Representation",
-    "summary": "Reports on lawsuits involving AI-generated sexualized images underscore how creative generation can produce serious harms outside conventional media workflows. The issue is directly relevant to designers developing safeguards, consent mechanisms, and provenance systems.",
-    "url": "https://danbgoldman.substack.com/p/last-week-in-generative-media-113026",
+    "id": "ai_accessible_code_design",
+    "category": "CX_UX",
+    "headline": "AI-Assisted Code Raises New Accessibility Questions",
+    "summary": "Recent design discussion highlights AI’s ability to generate accessible code while implicitly raising questions about evaluation, accountability, and hidden failures. The key opportunity is pairing code generation with repeatable accessibility tests rather than treating generated output as trustworthy by default.",
+    "url": "https://www.smashingmagazine.com/",
+    "relevance": 81
+  },
+  {
+    "id": "ai_experience_evaluation_tests",
+    "category": "CX_UX",
+    "headline": "Repeatable Evals Become Core to AI Experience Design",
+    "summary": "Designers are increasingly using repeatable evaluations to assess AI experiences instead of relying only on subjective usability sessions. This shifts UX practice toward measuring consistency, failure modes, recoverability, and behavioral quality over time.",
+    "url": "https://www.smashingmagazine.com/",
+    "relevance": 87
+  },
+  {
+    "id": "damon_albarn_artificial_score",
+    "category": "SONIC",
+    "headline": "Damon Albarn Uses Sound to Expose AI’s Creative Limits",
+    "summary": "Damon Albarn’s score for Artificial treats AI as an object of musical critique rather than a neutral production aid. The project makes authorship, emotional intentionality, and the perceived emptiness of automated creativity audible through composition and performance.",
+    "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/damon-albarn-artificial-score-interview-1236766309/",
+    "relevance": 94
+  },
+  {
+    "id": "ai_music_creator_adoption_korea",
+    "category": "SONIC",
+    "headline": "Korean Survey Tracks Creators’ Rapid AI Adoption",
+    "summary": "A South Korean survey reports that more than 73 percent of music creators use or plan to use AI. The finding points toward a near-term transformation of composition, arrangement, and production workflows, while intensifying questions about attribution and creative labor.",
+    "url": "https://ai-today.com/hubs/category/kreativ?lang=en",
     "relevance": 86
+  },
+  {
+    "id": "deezer_ai_track_flood",
+    "category": "SONIC",
+    "headline": "Streaming Platforms Face an Explosion of AI-Made Tracks",
+    "summary": "Deezer reportedly receives roughly 90,000 AI-generated tracks per day, signaling a major change in the economics and discoverability of recorded sound. The design challenge is no longer only generating audio, but creating provenance, filtering, labeling, and meaningful listening experiences.",
+    "url": "https://ai-today.com/hubs/category/kreativ?lang=en",
+    "relevance": 91
+  },
+  {
+    "id": "neon_ai_home_decor",
+    "category": "STR_ART",
+    "headline": "Generative Design Moves From Screens Into Home Objects",
+    "summary": "Neon AI lets users create customized décor from text prompts across wall art, textiles, bedding, and table linens. The project is notable as a consumer-facing bridge between prompt-based image generation and physical environments, turning generative expression into material personalization.",
+    "url": "https://markets.businessinsider.com/news/currencies/neon-earth-launches-neon-ai-bringing-generative-ai-powered-design-to-home-d%C3%A9cor-1036824474",
+    "relevance": 82
+  },
+  {
+    "id": "variant_gestalt_design_model",
+    "category": "STR_ART",
+    "headline": "Gestalt Positions AI as a Design Model, Not a Coding Model",
+    "summary": "Variant’s Gestalt is described as an AI model built to design rather than code. Its significance lies in treating visual and structural design intent as the primary output, potentially challenging the prevailing workflow in which AI generates implementation only after human-authored concepts.",
+    "url": "https://applycoding.com/news/2026-12-03-startup-variant-unveils-gestalt-an-ai-model-built-to-design-rather-than-code",
+    "relevance": 88
+  },
+  {
+    "id": "ai_generated_art_independent_artists",
+    "category": "META",
+    "headline": "AI Image Flood Pressures Independent Artists",
+    "summary": "Reports describe AI-generated imagery taking commercial attention away from independent artists across social platforms. The development raises structural questions about platform incentives, cultural visibility, and whether abundance without provenance erodes the value of human-made work.",
+    "url": "https://ai-today.com/hubs/category/kreativ?lang=en",
+    "relevance": 89
+  },
+  {
+    "id": "ai_animation_education_broadcast",
+    "category": "STR_ART",
+    "headline": "South Korean Broadcaster Airs Five AI-Produced Animated Series",
+    "summary": "South Korea’s EBS is airing five animated series produced with generative AI. The experiment is significant for creative production because educational broadcasting becomes a testbed for AI-assisted narrative pipelines, visual consistency, labor models, and audience expectations.",
+    "url": "https://ai-today.com/hubs/category/kreativ?lang=en",
+    "relevance": 84
+  },
+  {
+    "id": "ai_training_clauses_dubbing_actors",
+    "category": "SONIC",
+    "headline": "Dubbing Contracts Confront AI Voice Replication",
+    "summary": "Recent creative-industry disputes concern AI training clauses and digital copies of dubbing actors. The issue connects voice synthesis to consent, identity, and labor rights, making contract design a crucial part of future audio-production systems.",
+    "url": "https://ai-today.com/hubs/category/kreativ?lang=en",
+    "relevance": 93
+  },
+  {
+    "id": "ai_copies_artist_commissions",
+    "category": "STR_ART",
+    "headline": "AI Copies Threaten Commission-Based Artist Work",
+    "summary": "Reports indicate that AI-generated imitations are reducing commissions for artists while making stylistic replication easier. Beyond copyright, this challenges how creative marketplaces recognize originality, compensate expertise, and distinguish influence from extraction.",
+    "url": "https://ai-today.com/hubs/category/kreativ?lang=en",
+    "relevance": 90
+  },
+  {
+    "id": "ai_creativity_authorship_debate",
+    "category": "META",
+    "headline": "Artists Reopen the Question of What Counts as Creativity",
+    "summary": "Public debate around AI-generated art and music continues to center on whether creative work requires intention, lived experience, or simply compelling output. The current discourse is valuable for design because it reframes AI systems as participants in cultural arguments, not just productivity tools.",
+    "url": "https://ai-today.com/hubs/category/kreativ?lang=en",
+    "relevance": 88
   }
 ]
