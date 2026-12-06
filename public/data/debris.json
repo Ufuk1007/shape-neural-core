@@ -1,138 +1,146 @@
 [
   {
-    "id": "bvi_first_ai_learning",
-    "category": "CX_UX",
-    "headline": "Blind Students Help Redesign AI Learning Assistants",
-    "summary": "Georgia Tech researchers worked with blind and visually impaired students to define nonvisual interaction principles for AI-assisted programming. The project emphasizes contextual help and step-by-step guidance rather than answer generation, offering a stronger model for inclusive educational UX.",
-    "url": "https://news.research.gatech.edu/2026/12/03/georgia-tech-researchers-show-how-design-more-accessible-ai",
+    "id": "human_washing_ai_art",
+    "category": "META",
+    "headline": "The rise of “human washing” in AI-made art",
+    "summary": "People are commissioning artists to recreate AI-generated images, music, and designs in physical or human-made form. The practice exposes a new tension between authorship, authenticity, labor, and the perceived value of human touch.",
+    "url": "https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing",
     "relevance": 94
   },
   {
-    "id": "ai_accessibility_feedback_loop",
+    "id": "accessible_ai_for_bvi_learners",
     "category": "CX_UX",
-    "headline": "AI May Be Breaking Accessibility Faster Than It Fixes It",
-    "summary": "An accessibility analysis examines the tension between helpful AI assistive tools and AI-generated interfaces that introduce new barriers. It raises a critical design question: whether accessibility should be treated as an adaptive system property rather than a compliance layer.",
-    "url": "https://www.24a11y.com/",
+    "headline": "Designing AI assistants around blind learners’ workflows",
+    "summary": "Georgia Tech researchers worked with blind and visually impaired students to define more inclusive interaction principles for AI programming assistants. The work emphasizes contextual, nonvisual guidance and step-by-step support instead of answer dumping.",
+    "url": "https://news.research.gatech.edu/2026/12/03/georgia-tech-researchers-show-how-design-more-accessible-ai",
+    "relevance": 97
+  },
+  {
+    "id": "albarn_artificial_score",
+    "category": "SONIC",
+    "headline": "Damon Albarn turns AI anxiety into a film score",
+    "summary": "Damon Albarn’s score for Artificial uses music to interrogate the cultural and emotional consequences of AI. His skepticism toward outsourced creativity makes the project a useful case study in human agency, authorship, and machine-assisted composition.",
+    "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/damon-albarn-artificial-score-interview-1236766309/",
     "relevance": 91
   },
   {
-    "id": "ears_ketch_accessible_creative_code",
+    "id": "dataland_plus_ultra_residency",
+    "category": "STR_ART",
+    "headline": "Artists explore AI through the Dataland residency",
+    "summary": "Four artists debuted installations developed through an AI-focused residency at Refik Anadol’s Dataland. The exhibition offers a view of AI as a material and conceptual medium embedded in sustained artistic practice rather than a one-click image generator.",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+    "relevance": 90
+  },
+  {
+    "id": "youtube_ai_music_royalty_shift",
     "category": "SONIC",
-    "headline": "Music Coding Becomes a Testbed for Inclusive AI Design",
-    "summary": "Georgia Tech’s EarSketch platform connects accessible programming education with music creation for blind and visually impaired learners. The work suggests that sound can function as both a creative medium and a navigational language for AI-assisted learning.",
-    "url": "https://news.research.gatech.edu/2026/12/03/georgia-tech-researchers-show-how-design-more-accessible-ai",
+    "headline": "YouTube redraws the economic boundary around AI music",
+    "summary": "YouTube is reportedly excluding fully AI-generated music from subscription royalty payouts while prioritizing protections for musicians. The policy makes platform incentives part of the creative debate over contribution, provenance, and human performance.",
+    "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+    "relevance": 93
+  },
+  {
+    "id": "vocal_likeness_detection",
+    "category": "SONIC",
+    "headline": "Voice-likeness detection targets synthetic artist impersonation",
+    "summary": "YouTube is introducing detection for AI-generated imitations of artists’ singing voices. This points toward a new layer of audio UX and platform governance in which vocal identity becomes something systems must detect, verify, and protect.",
+    "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+    "relevance": 95
+  },
+  {
+    "id": "canva_scene_graph_generation",
+    "category": "STR_ART",
+    "headline": "Canva’s image model plans layouts before rendering",
+    "summary": "Canva’s reported image-generation approach uses a scene-graph-like planning stage before diffusion rendering. Separating composition from pixel generation could improve controllability, layout coherence, and the relationship between generative systems and design intent.",
+    "url": "https://ai-today.com/topics/kreativ?lang=en",
+    "relevance": 88
+  },
+  {
+    "id": "generative_home_decor_design",
+    "category": "STR_ART",
+    "headline": "Generative design moves from screens into home décor",
+    "summary": "Neon AI lets customers create personalized décor concepts from text prompts. The development is notable because it connects generative ideation with physical production, turning prompt-based aesthetics into objects that occupy domestic space.",
+    "url": "https://markets.businessinsider.com/news/currencies/neon-earth-launches-neon-ai-bringing-generative-ai-powered-design-to-home-d%C3%A9cor-1036824474",
+    "relevance": 78
+  },
+  {
+    "id": "ai_assisted_ux_quality_control",
+    "category": "CX_UX",
+    "headline": "AI-assisted UX needs evidence, not just faster prototypes",
+    "summary": "A recent UX workflow argues that AI should support research, ideation, and prototyping while retaining human checks for usability, accessibility, and evidence. Its central design implication is that acceleration without judgment can amplify weak decisions.",
+    "url": "https://zolveacademy.com/articles/how-to-use-ai-in-ui-ux-design",
+    "relevance": 76
+  },
+  {
+    "id": "creative_agency_vs_ai_automation",
+    "category": "META",
+    "headline": "The creative agency question moves from theory to practice",
+    "summary": "Debate around AI music increasingly distinguishes between artists who build tools for their own practice and users who outsource production entirely. That distinction reframes creativity as a relationship between intention, skill, tooling, and accountability.",
+    "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/damon-albarn-artificial-score-interview-1236766309/",
     "relevance": 89
   },
   {
-    "id": "dataland_realtime_ai_karaoke",
-    "category": "SONIC",
-    "headline": "An AI Karaoke Installation Improvises with Visitors",
-    "summary": "Artist Maya Man’s Dataland installation combines visitor-facing lyrics with an instrumental soundtrack generated continuously by an AI model. The work reframes generative audio as a live social instrument rather than a passive production tool.",
-    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
-    "relevance": 90
-  },
-  {
-    "id": "dataland_plus_ultra",
-    "category": "STR_ART",
-    "headline": "Artists Use AI to Turn Exhibition Space into a Living System",
-    "summary": "The Plus Ultra residency presents artists exploring AI through installations, language, image, and interaction. Its importance lies in treating AI as part of an artistic environment and process, not merely as an image-generation shortcut.",
-    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
-    "relevance": 87
-  },
-  {
-    "id": "generative_art_human_complexity",
+    "id": "ai_artist_residencies_as_method",
     "category": "META",
-    "headline": "Generative Art Asks How AI Can Preserve Human Complexity",
-    "summary": "The 2026 Generative Art conference centers on the relationship between AI, subjective design, and the preservation of human complexity. Its framing positions generative systems as cultural and philosophical instruments rather than purely technical engines.",
-    "url": "https://generativeart.com/",
+    "headline": "Residencies give artists time to define AI’s role",
+    "summary": "The Dataland residency presents AI experimentation through commissioned, sustained work rather than isolated tool demos. Such programs may help establish new artistic methods in which technical systems are questioned, customized, and embedded in cultural context.",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
     "relevance": 86
   },
   {
-    "id": "art_basel_algorithmic_attention",
+    "id": "human_touch_as_design_value",
     "category": "STR_ART",
-    "headline": "Artists Turn Recommendation Algorithms into Subject Matter",
-    "summary": "Art Basel’s Generation exhibition includes interactive works examining algorithms embedded in everyday platforms, including recommendation and attention systems. These projects shift generative art from producing images toward exposing the invisible systems that shape perception.",
-    "url": "https://utsutsu.art/news/en/art-basel-miami-beach-2026-zero-10-ai-generative-art/",
-    "relevance": 90
-  },
-  {
-    "id": "art_basel_ai_textile_translation",
-    "category": "STR_ART",
-    "headline": "Generative Code Crosses into Textile Practice",
-    "summary": "Emily Xie’s exhibited work translates generative-art logic into embroidered forms. The material shift demonstrates how computational aesthetics can gain new meaning when moved from screens into tactile, labor-intensive craft.",
-    "url": "https://utsutsu.art/news/en/art-basel-miami-beach-2026-zero-10-ai-generative-art/",
-    "relevance": 83
-  },
-  {
-    "id": "human_washing_creative_pipeline",
-    "category": "META",
-    "headline": "The Rise of Human-Washing in AI-Made Design",
-    "summary": "A growing practice involves commissioning artists, jewelers, or furniture makers to physically recreate AI-generated concepts. This complicates authorship by separating ideation, aesthetic labor, fabrication, and responsibility across humans and models.",
+    "headline": "Human re-creation becomes a new creative service",
+    "summary": "Commissioning professionals to remake AI outputs suggests that generated concepts and human execution are becoming separate markets. The pattern could create hybrid workflows while also raising questions about whether authenticity is being designed as a visible layer after generation.",
     "url": "https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing",
     "relevance": 92
   },
   {
-    "id": "human_washing_authorship",
-    "category": "STR_ART",
-    "headline": "AI Concepts Are Becoming Briefs for Human Makers",
-    "summary": "Designers and craftspeople are being hired to turn generated images into physical objects and finished artworks. The pattern reveals an emerging creative workflow in which AI supplies speculative form while human practitioners restore feasibility, material judgment, and cultural accountability.",
-    "url": "https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing",
-    "relevance": 88
-  },
-  {
-    "id": "ai_poster_aesthetic_resistance",
-    "category": "STR_ART",
-    "headline": "A Film Poster Uses AI’s Visual Errors as Critique",
-    "summary": "The poster for Artificial deliberately approximates the surreal distortions associated with generative-image systems. Rather than hiding model failure, the design turns awkwardness and synthetic excess into a visual language of resistance.",
-    "url": "https://thefilmstage.com/posterized-december-2026-artificial-la-gradiva-rose-more/",
-    "relevance": 81
-  },
-  {
-    "id": "prompt_to_home_decor",
+    "id": "nonvisual_expressive_programming",
     "category": "CX_UX",
-    "headline": "Text Prompts Become a Home-Décor Design Interface",
-    "summary": "Neon AI lets shoppers generate customized décor concepts from natural-language prompts. The notable UX shift is the movement from browsing fixed catalogs toward participatory product definition, though the approach also raises questions about manufacturability and user expectation.",
-    "url": "https://markets.businessinsider.com/news/currencies/neon-earth-launches-neon-ai-bringing-generative-ai-powered-design-to-home-d%C3%A9cor-1036824474",
-    "relevance": 76
+    "headline": "Accessible AI can teach through interaction, not answers",
+    "summary": "Research with blind and visually impaired students proposes assistants that respond to what learners are doing inside programming environments. The model shifts educational UX from generic question answering toward situated, exploratory guidance.",
+    "url": "https://news.research.gatech.edu/2026/12/03/georgia-tech-researchers-show-how-design-more-accessible-ai",
+    "relevance": 96
   },
   {
-    "id": "ai_design_quality_controls",
-    "category": "CX_UX",
-    "headline": "AI-Assisted UX Needs Human Testing at Every Stage",
-    "summary": "A practical design framework argues that AI can support research and prototyping only when paired with evidence checks, accessibility review, and testing with real users. It highlights a central interaction-design principle: generated interfaces must be evaluated as complete tasks, including failure states.",
-    "url": "https://zolveacademy.com/articles/how-to-use-ai-in-ui-ux-design",
-    "relevance": 72
-  },
-  {
-    "id": "generative_art_as_subjective_design",
+    "id": "platform_governance_of_ai_music",
     "category": "META",
-    "headline": "Generative Systems Move from Automation toward Subjectivity",
-    "summary": "The Generative Art conference frames AI as an evolution of design shaped by vision, interpretation, and subjective agency. This perspective challenges the assumption that generative practice is valuable primarily because it increases output volume.",
-    "url": "https://generativeart.com/",
-    "relevance": 84
+    "headline": "Platforms are becoming arbiters of musical authenticity",
+    "summary": "Royalty exclusions and voice-likeness detection show platforms actively defining which forms of AI-assisted music receive distribution and compensation. These decisions will shape not only markets but also public ideas about legitimate musical authorship.",
+    "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+    "relevance": 94
   },
   {
-    "id": "algorithmic_attention_installations",
-    "category": "META",
-    "headline": "Interactive Art Makes Platform Logic Visible",
-    "summary": "Works in the Generation exhibition examine how recommendation algorithms influence attention and everyday behavior. By making these mechanisms experiential, the installations translate abstract computational governance into embodied cultural critique.",
-    "url": "https://utsutsu.art/news/en/art-basel-miami-beach-2026-zero-10-ai-generative-art/",
-    "relevance": 88
-  },
-  {
-    "id": "ai_as_real_time_performer",
-    "category": "SONIC",
-    "headline": "Generative Audio Becomes a Co-Performer",
-    "summary": "The Dataland installation uses continuously generated music alongside visitor-driven vocal interaction. This points toward a performance model where AI supplies evolving sonic context and the audience becomes part of the composition.",
+    "id": "ai_as_material_in_installation",
+    "category": "STR_ART",
+    "headline": "AI appears as an installation material, not merely an image tool",
+    "summary": "The Dataland exhibition features artists using AI within new installations and broader creative systems. This signals a move toward experiential and spatial practices where generated behavior, data, and interaction matter as much as visual output.",
     "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
-    "relevance": 88
+    "relevance": 89
   },
   {
-    "id": "computational_art_material_turn",
-    "category": "STR_ART",
-    "headline": "Generative Art Expands Beyond the Screen",
-    "summary": "The exhibition’s combination of real-time digital works and textile-based pieces demonstrates a broader material turn in AI art. Computational processes gain new cultural stakes when translated into objects, surfaces, and physical labor.",
-    "url": "https://utsutsu.art/news/en/art-basel-miami-beach-2026-zero-10-ai-generative-art/",
-    "relevance": 82
+    "id": "synthetic_music_quality_pressure",
+    "category": "SONIC",
+    "headline": "AI music faces a platform response to synthetic abundance",
+    "summary": "YouTube’s reported restrictions respond to the growing volume of fully AI-generated music and concerns about low-quality uploads. The shift may encourage more transparent hybrid practices that foreground performers, composers, and meaningful human direction.",
+    "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+    "relevance": 90
+  },
+  {
+    "id": "prompt_to_object_pipeline",
+    "category": "CX_UX",
+    "headline": "Prompt interfaces are entering product customization",
+    "summary": "Generative décor tools connect natural-language ideation with a purchasing and fabrication pipeline. This creates a new UX challenge: helping users move from ambiguous aesthetic language to manufacturable, personalized design decisions.",
+    "url": "https://markets.businessinsider.com/news/currencies/neon-earth-launches-neon-ai-bringing-generative-ai-powered-design-to-home-d%C3%A9cor-1036824474",
+    "relevance": 80
+  },
+  {
+    "id": "authorship_after_generation",
+    "category": "META",
+    "headline": "AI-generated concepts expose a split between idea and making",
+    "summary": "The practice of having humans recreate AI-generated work separates conceptual novelty from craft execution. It offers a concrete lens for reconsidering authorship, creative labor, and whether an artwork’s meaning lies in its origin, process, or final form.",
+    "url": "https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing",
+    "relevance": 95
   }
 ]
