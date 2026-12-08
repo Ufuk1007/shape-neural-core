@@ -1,146 +1,146 @@
 [
   {
-    "id": "posthuman_sentience_ai_creativity",
-    "category": "META",
-    "headline": "Posthuman Sentience Reframes AI, Art, and Consciousness",
-    "summary": "A forthcoming interdisciplinary conference examines AI through consciousness, identity, creativity, and human–machine interaction. Its inclusion of visual art, music, and performance makes it especially relevant to designers building cultural systems around AI.[1]",
-    "url": "https://call-for-papers.sas.upenn.edu/node/110416",
-    "relevance": 86
-  },
-  {
-    "id": "spero_open_voice_model",
-    "category": "SONIC",
-    "headline": "An Open Voice Model Targets High-Fidelity Speech Synthesis",
-    "summary": "Spero-1 is presented as an Apache 2.0 English voice model built on Qwen3-TTS. Its open licensing and reported design-community ranking suggest potential for experimental voice interfaces and independent sonic work.[2]",
-    "url": "https://fervorcreativeai.com/briefings/2026-12-06-0509/",
-    "relevance": 82
-  },
-  {
-    "id": "clauditor_automated_screen_video",
-    "category": "CX_UX",
-    "headline": "Raw Screen Recordings Become Polished Product Tutorials",
-    "summary": "Clauditor reportedly transforms an unedited screen recording into a structured tutorial with intelligent cuts, zooms, contextual highlights, captions, translation, and ducked music. This points toward interfaces that can explain themselves from imperfect human demonstrations.[2]",
-    "url": "https://fervorcreativeai.com/briefings/2026-12-06-0509/",
-    "relevance": 88
-  },
-  {
-    "id": "tac_timestamped_audio_captioning",
-    "category": "SONIC",
-    "headline": "Timestamped Audio Captioning Connects Sound to Precise Events",
-    "summary": "Adobe Research highlights TAC, a system for timestamped audio captioning. Temporal descriptions of speech, music, and environmental sound could improve accessible media, searchable archives, and context-aware creative tools.[3]",
-    "url": "https://research.adobe.com/research/audio/",
-    "relevance": 89
-  },
-  {
-    "id": "v2m_zero_video_music",
-    "category": "SONIC",
-    "headline": "Zero-Pair Video-to-Music Generation Aligns Sound and Image",
-    "summary": "V2M-Zero explores time-aligned music generation from video without paired training examples. The approach is significant for filmmakers and interaction designers seeking adaptive scores without manually labeling audiovisual datasets.[3]",
-    "url": "https://research.adobe.com/research/audio/",
+    "id": "drawing_mcp_agent_canvas",
+    "category": "STR_ART",
+    "headline": "Open-source MCP server gives AI agents a drawable canvas",
+    "summary": "Drawing MCP provides agents with a canvas, 26 brushes, and SVG export, turning visual creation into an editable interaction rather than a one-shot prompt. It points toward agent systems that can work spatially and iteratively like design collaborators.",
+    "url": "https://ai-today.com/topics/kreativ?lang=en",
     "relevance": 94
   },
   {
-    "id": "soundstager_story_driven_soundscapes",
-    "category": "SONIC",
-    "headline": "SoundStager Turns Narrative Intent into Interactive Soundscapes",
-    "summary": "SoundStager is described as an interactive system for designing story-driven generative soundscapes for video. Its emphasis on authorial control suggests a model of AI as a compositional partner rather than a one-click audio generator.[3]",
-    "url": "https://research.adobe.com/research/audio/",
-    "relevance": 93
-  },
-  {
-    "id": "project_sound_bender_spatial_audio_mixing",
-    "category": "SONIC",
-    "headline": "Project Sound Bender Mixes Generated Effects Spatially",
-    "summary": "Project Sound Bender generates sound effects from text, synchronizes them to video, and lets users blend four sounds by moving through a two-dimensional square. The spatial control model offers a tactile alternative to prompt-only sound design.[7]",
-    "url": "https://designintelligencegraph.com/daily",
-    "relevance": 91
-  },
-  {
-    "id": "ai_silent_speech_interface",
-    "category": "CX_UX",
-    "headline": "Silent Speech Recognition Exposes the Limits of Vision-Only UX",
-    "summary": "A reported system decodes mouthed speech from video but reaches substantially lower accuracy than audio-based recognition. Its limitations highlight both the promise of silent interfaces and the accessibility risks of treating visual inference as a replacement for sound.[7]",
-    "url": "https://designintelligencegraph.com/daily",
-    "relevance": 78
-  },
-  {
-    "id": "ai_tutorial_adaptive_accessibility",
-    "category": "CX_UX",
-    "headline": "Automatic Tutorials Could Make Software More Legible",
-    "summary": "AI-generated tutorials that crop distractions, follow interface elements, translate captions, and synchronize narration demonstrate a path toward adaptive onboarding. The same techniques could turn user activity into personalized explanations for novice and disabled users.[2]",
-    "url": "https://fervorcreativeai.com/briefings/2026-12-06-0509/",
-    "relevance": 84
-  },
-  {
-    "id": "generative_art_2026_conference",
+    "id": "agent_built_blender_fight",
     "category": "STR_ART",
-    "headline": "Generative Art Expands into Architecture, Biology, and Live Coding",
-    "summary": "The Generative Art International Conference’s program spans algorithmic art, generative architecture, geometry, artificial life, live coding music, procedural sound, and AI identity. Its breadth signals a movement treating AI as a medium across physical, sonic, and philosophical systems.[4]",
-    "url": "https://generativeart.com/",
-    "relevance": 85
-  },
-  {
-    "id": "generative_philosophy_ai_identity",
-    "category": "META",
-    "headline": "Generative Art Makes AI Identity an Artistic Material",
-    "summary": "The conference frames “generative singularity” and AI identity alongside digital design and generative production. This creates a provocative design space where the question is not only what AI makes, but how machine agency itself becomes represented.[4]",
-    "url": "https://generativeart.com/",
-    "relevance": 83
-  },
-  {
-    "id": "feminist_ai_moral_personhood",
-    "category": "META",
-    "headline": "Feminist Philosophy Challenges Simplistic AI Personhood Debates",
-    "summary": "A new AI ethics paper separates computational intelligence, behavioral agency, phenomenal consciousness, moral status, and legal recognition. Its feminist framework shifts attention from whether AI is conscious to how power determines which entities receive recognition and protection.[5]",
-    "url": "https://link.springer.com/article/10.1007/s43681-026-01573-7",
-    "relevance": 95
-  },
-  {
-    "id": "ai_creation_ownership_politics",
-    "category": "META",
-    "headline": "Artificial Creation Reopens Questions of Ownership and Responsibility",
-    "summary": "The same philosophical analysis connects artificial creation with ownership, moral personhood, and obligations to future generations. For creative systems, it foregrounds who controls generated cultural artifacts and who bears responsibility for their consequences.[5]",
-    "url": "https://link.springer.com/article/10.1007/s43681-026-01573-7",
-    "relevance": 91
-  },
-  {
-    "id": "authenticity_gap_human_creativity",
-    "category": "META",
-    "headline": "GenAI Is Recast as a Collaborator, Not a Human Creative Substitute",
-    "summary": "A Journal of Creativity article argues that generative AI cannot replicate human creativity while still producing valuable artifacts. It locates creative value in human purpose, ethical responsibility, and cultural interpretation—an important framework for AI-assisted art direction.[6]",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2713374526000130",
+    "headline": "An AI agent builds a Blender fight sequence",
+    "summary": "An agent-built Blender animation demonstrates AI operating inside a complex 3D production workflow rather than merely generating finished images. The experiment suggests a future of procedural direction, scene construction, and rapid visual iteration through creative agents.",
+    "url": "https://studios.greatcreations.art/daily-design/",
     "relevance": 92
   },
   {
-    "id": "human_creativity_artificial_creation",
-    "category": "META",
-    "headline": "When Should Designers Outsource Creativity to Machines?",
-    "summary": "A forthcoming Cambridge Element examines whether AI will expand or diminish creativity and argues that valuable products do not necessarily imply genuine machine creativity. Its central design question is when relying on artificial creation is justified—and when it erodes human agency.[8]",
-    "url": "https://www.cambridge.org/core/publications/elements/cambridge-elements-in-philosophy-and-ai/listing",
-    "relevance": 94
-  },
-  {
-    "id": "aesthetic_alienation_ai_image",
+    "id": "claude_blender_paid_3d_ad",
     "category": "STR_ART",
-    "headline": "AI Images Become a Site of Aesthetic Alienation",
-    "summary": "A Vanderbilt seminar examines AI and aesthetic alienation, focusing on how generative images reshape contemporary ideas of image-making and creativity. The topic offers a critical lens for artists investigating abundance, authorship, and estrangement from visual labor.[9]",
-    "url": "https://as.vanderbilt.edu/robert-penn-warren-center/ai-and-the-human-seminar-information/",
-    "relevance": 87
+    "headline": "AI-directed Blender work enters paid commercial production",
+    "summary": "A 3D advertisement reportedly coded in a day with an AI assistant shows generative workflows moving from demonstration to commissioned design work. The significant shift is not image generation alone, but AI participation in modeling, scripting, and production assembly.",
+    "url": "https://studios.greatcreations.art/daily-design/",
+    "relevance": 89
   },
   {
-    "id": "consciousness_and_ai_chalmers",
+    "id": "genixfile_editable_print_design",
+    "category": "STR_ART",
+    "headline": "AI designs that respect real-world print constraints",
+    "summary": "Genixfile targets editable layouts that follow bleed and size specifications, addressing a persistent gap between generative imagery and production-ready design. It matters because constraint-aware generation can make AI more useful to practitioners without removing their control.",
+    "url": "https://ai-today.com/topics/kreativ?lang=en",
+    "relevance": 88
+  },
+  {
+    "id": "harto_physical_ai_surfaces",
+    "category": "STR_ART",
+    "headline": "Artist Harto lets AI respond to physical matter",
+    "summary": "Harto combines painting, handmade paper, sculpture, generative algorithms, plotters, and AI systems that interpret physical surfaces. The practice reframes AI as a responsive layer in a material ecology, questioning authorship, memory, and time.",
+    "url": "https://fadmagazine.com/2026/12/04/harto-artist-interview-art-ai-nature-digital/",
+    "relevance": 95
+  },
+  {
+    "id": "dataland_plus_ultra_residency",
+    "category": "STR_ART",
+    "headline": "Artists explore AI as a medium for intimacy and obsession",
+    "summary": "The Plus Ultra residency presents artists using generative systems across visual and sonic practices, including work combining lyrics with machine-generated music. Its value lies in treating AI as an artistic material for examining human relationships with technology.",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+    "relevance": 91
+  },
+  {
+    "id": "human_washing_ai_art",
     "category": "META",
-    "headline": "AI Consciousness Remains a Live Philosophical Design Problem",
-    "summary": "A Vanderbilt program featuring David Chalmers places consciousness and AI alongside ethics, moral frameworks, and questions of standing. The pairing matters for designers because claims about machine experience increasingly influence how interfaces invite trust, empathy, and attachment.[9]",
-    "url": "https://as.vanderbilt.edu/robert-penn-warren-center/ai-and-the-human-seminar-information/",
+    "headline": "AI-generated concepts are being rebuilt by human artists",
+    "summary": "Clients are commissioning artists and craftspeople to recreate AI-generated images, music, and designs in physical or human-made form. This emerging practice complicates the replacement narrative and exposes new questions about authorship, labor, authenticity, and value.",
+    "url": "https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing",
+    "relevance": 93
+  },
+  {
+    "id": "phenomenology_mortal_bodies_ai",
+    "category": "META",
+    "headline": "A new thesis asks what human creativity is worth",
+    "summary": "The UKRI-supported project examines artistic expression, algorithmic text generation, and the value of human creativity as creative labor is increasingly outsourced. Its phenomenological framing shifts the debate from capability toward embodiment, mortality, and lived experience.",
+    "url": "https://gtr.ukri.org/find-research-and-innovation/project/cbc00757-ef5d-4edf-9001-e4437c2e8cf7",
+    "relevance": 96
+  },
+  {
+    "id": "beat_the_bot_creativity_simulation",
+    "category": "CX_UX",
+    "headline": "Interactive simulation teaches where human creativity excels",
+    "summary": "Beat the Bot lets participants experience creative tasks designed around differences between human and machine strengths. This is a notable UX intervention because it turns abstract AI-creativity research into an experiential tool for reflection and learning.",
+    "url": "https://www.kellogg.northwestern.edu/news/blog/2026/12/03/beat-bot-ai-creativity/",
     "relevance": 90
   },
   {
-    "id": "ai_music_procedural_sound",
+    "id": "krea_multi_agent_creative_workspace",
+    "category": "CX_UX",
+    "headline": "Creative workspaces coordinate specialized AI design agents",
+    "summary": "Krea Bots organizes roles such as art direction, motion graphics, design, image, video, sound, and coordination into a shared workspace. The interaction model suggests a shift from one assistant answering prompts to a small creative production team managed through delegation.",
+    "url": "https://aistackcrunch.com/new/",
+    "relevance": 87
+  },
+  {
+    "id": "ai_agents_blender_spatial_workflows",
+    "category": "CX_UX",
+    "headline": "Agents learn to navigate Blender from multiple viewpoints",
+    "summary": "Reports of agents operating Blender from every side point to a difficult UX problem: teaching AI spatial reasoning inside professional interfaces. This could enable more natural collaboration with 3D tools while exposing the need for inspectable actions and robust human override.",
+    "url": "https://studios.greatcreations.art/daily-design/",
+    "relevance": 91
+  },
+  {
+    "id": "ai_print_bleed_constraints",
+    "category": "CX_UX",
+    "headline": "Constraint-aware generation brings AI closer to production UX",
+    "summary": "Design generation that understands bleed, dimensions, and editability addresses the practical constraints designers face after ideation. The development is significant because it connects conversational creation with tangible workflow requirements.",
+    "url": "https://ai-today.com/topics/kreativ?lang=en",
+    "relevance": 86
+  },
+  {
+    "id": "desdemonas_dream_robot_music",
     "category": "SONIC",
-    "headline": "Generative Music Moves Beyond Songs Toward Procedural Worlds",
-    "summary": "The Generative Art conference explicitly connects generative music, live coding, and procedural sounds with AI and generative design. This points toward continuously evolving sonic environments for installations, games, performances, and responsive interfaces.[4]",
-    "url": "https://generativeart.com/",
+    "headline": "Robot Desi becomes an unpredictable musical collaborator",
+    "summary": "Desdemona’s Dream integrates AI into textures, transitions, and interventions rather than presenting machine authorship as the spectacle. The project treats unpredictability and imperfection as compositional resources in dialogue with human musicians.",
+    "url": "https://frontview-magazine.be/en/article/desdemonas-dream-press-advance-riyl-frank-zappa-john-zorn-robots",
+    "relevance": 97
+  },
+  {
+    "id": "dataland_machine_generated_karaoke",
+    "category": "SONIC",
+    "headline": "Machine music turns karaoke into a study of intimacy",
+    "summary": "A residency work combines lyrics and machine-generated music around the idea of karaoke as an empty orchestra. Rather than treating synthesis as a novelty, it uses generative sound to explore obsession, intimacy, and changing human-machine relationships.",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+    "relevance": 92
+  },
+  {
+    "id": "krea_sound_agent",
+    "category": "SONIC",
+    "headline": "Sound design joins a coordinated network of creative agents",
+    "summary": "Krea’s workspace includes a specialized sound role alongside visual and motion agents. This matters for sonic practice because it positions audio as an integrated design layer in multimodal production rather than an afterthought to image and video generation.",
+    "url": "https://aistackcrunch.com/new/",
     "relevance": 84
+  },
+  {
+    "id": "human_recreated_ai_music",
+    "category": "SONIC",
+    "headline": "People commission musicians to remake AI-generated songs",
+    "summary": "The reported practice of having human professionals recreate machine-generated music reveals a new loop between synthetic ideation and embodied performance. It raises practical and philosophical questions about whether the value lies in the concept, the execution, or the provenance.",
+    "url": "https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing",
+    "relevance": 90
+  },
+  {
+    "id": "ai_animation_ebs_series",
+    "category": "STR_ART",
+    "headline": "South Korean broadcaster selects five AI-made animation series",
+    "summary": "EBS selected five generative-AI animation projects from hundreds of submissions for broadcast. The development offers a useful case study in how public media may structure large-scale experimentation while reshaping animation pipelines and authorship models.",
+    "url": "https://ai-today.com/topics/kreativ?lang=en",
+    "relevance": 82
+  },
+  {
+    "id": "generative_art_human_authorship",
+    "category": "META",
+    "headline": "Generative art becomes a test of shared authorship",
+    "summary": "Across artist interviews, residencies, and human reconstruction practices, AI is increasingly framed as a collaborator, interpreter, or volatile material rather than an autonomous author. This emerging perspective is consequential for design systems because it favors negotiated agency over simple automation.",
+    "url": "https://fadmagazine.com/2026/12/04/harto-interview-art-ai-nature-digital/",
+    "relevance": 94
   }
 ]
