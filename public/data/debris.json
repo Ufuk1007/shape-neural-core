@@ -1,146 +1,130 @@
 [
   {
-    "id": "drawing_mcp_agent_canvas",
+    "id": "artist_created_styles_gemini",
     "category": "STR_ART",
-    "headline": "Open-source MCP server gives AI agents a drawable canvas",
-    "summary": "Drawing MCP provides agents with a canvas, 26 brushes, and SVG export, turning visual creation into an editable interaction rather than a one-shot prompt. It points toward agent systems that can work spatially and iteratively like design collaborators.",
-    "url": "https://ai-today.com/topics/kreativ?lang=en",
-    "relevance": 94
+    "headline": "Google brings artist-authored visual styles to Gemini",
+    "summary": "Artist-created styles let users work within recognizable visual languages rather than prompting from an undifferentiated model. The shift raises productive questions about attribution, collaboration, and whether style can function as a designed interface.",
+    "url": "https://www.khe.money/news",
+    "relevance": 85
   },
   {
-    "id": "agent_built_blender_fight",
-    "category": "STR_ART",
-    "headline": "An AI agent builds a Blender fight sequence",
-    "summary": "An agent-built Blender animation demonstrates AI operating inside a complex 3D production workflow rather than merely generating finished images. The experiment suggests a future of procedural direction, scene construction, and rapid visual iteration through creative agents.",
-    "url": "https://studios.greatcreations.art/daily-design/",
+    "id": "juice_one_design_taste_model",
+    "category": "CX_UX",
+    "headline": "Juice-1 aims to reason like a designer",
+    "summary": "Juice-1 is presented as a design-focused model trained around designer-like reasoning rather than general-purpose language generation. Its significance lies in treating taste, critique, and design judgment as modelable capabilities.",
+    "url": "https://www.khe.money/news",
+    "relevance": 90
+  },
+  {
+    "id": "seed_audio_video_conditioning",
+    "category": "SONIC",
+    "headline": "Seed Audio 1.5 generates complete soundtracks from video",
+    "summary": "The system creates dialogue, sound effects, and music from a reference video and prompt in one pass. This points toward audiovisual generation as a unified compositional process rather than separate post-production layers.",
+    "url": "https://www.khe.money/news",
     "relevance": 92
   },
   {
-    "id": "claude_blender_paid_3d_ad",
+    "id": "qwen_svg_multimodal_code",
     "category": "STR_ART",
-    "headline": "AI-directed Blender work enters paid commercial production",
-    "summary": "A 3D advertisement reportedly coded in a day with an AI assistant shows generative workflows moving from demonstration to commissioned design work. The significant shift is not image generation alone, but AI participation in modeling, scripting, and production assembly.",
-    "url": "https://studios.greatcreations.art/daily-design/",
-    "relevance": 89
-  },
-  {
-    "id": "genixfile_editable_print_design",
-    "category": "STR_ART",
-    "headline": "AI designs that respect real-world print constraints",
-    "summary": "Genixfile targets editable layouts that follow bleed and size specifications, addressing a persistent gap between generative imagery and production-ready design. It matters because constraint-aware generation can make AI more useful to practitioners without removing their control.",
-    "url": "https://ai-today.com/topics/kreativ?lang=en",
-    "relevance": 88
-  },
-  {
-    "id": "harto_physical_ai_surfaces",
-    "category": "STR_ART",
-    "headline": "Artist Harto lets AI respond to physical matter",
-    "summary": "Harto combines painting, handmade paper, sculpture, generative algorithms, plotters, and AI systems that interpret physical surfaces. The practice reframes AI as a responsive layer in a material ecology, questioning authorship, memory, and time.",
-    "url": "https://fadmagazine.com/2026/12/04/harto-artist-interview-art-ai-nature-digital/",
-    "relevance": 95
-  },
-  {
-    "id": "dataland_plus_ultra_residency",
-    "category": "STR_ART",
-    "headline": "Artists explore AI as a medium for intimacy and obsession",
-    "summary": "The Plus Ultra residency presents artists using generative systems across visual and sonic practices, including work combining lyrics with machine-generated music. Its value lies in treating AI as an artistic material for examining human relationships with technology.",
-    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
-    "relevance": 91
-  },
-  {
-    "id": "human_washing_ai_art",
-    "category": "META",
-    "headline": "AI-generated concepts are being rebuilt by human artists",
-    "summary": "Clients are commissioning artists and craftspeople to recreate AI-generated images, music, and designs in physical or human-made form. This emerging practice complicates the replacement narrative and exposes new questions about authorship, labor, authenticity, and value.",
-    "url": "https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing",
-    "relevance": 93
-  },
-  {
-    "id": "phenomenology_mortal_bodies_ai",
-    "category": "META",
-    "headline": "A new thesis asks what human creativity is worth",
-    "summary": "The UKRI-supported project examines artistic expression, algorithmic text generation, and the value of human creativity as creative labor is increasingly outsourced. Its phenomenological framing shifts the debate from capability toward embodiment, mortality, and lived experience.",
-    "url": "https://gtr.ukri.org/find-research-and-innovation/project/cbc00757-ef5d-4edf-9001-e4437c2e8cf7",
+    "headline": "Qwen-SVG turns image, motion, text, and sound into one code stream",
+    "summary": "Qwen-SVG reportedly represents visual, typographic, animated, and audio elements through a shared SVG-like representation. The approach suggests a new creative medium where graphics and sound are authored as interoperable executable structures.",
+    "url": "https://aiweekly.co/ai-news-today",
     "relevance": 96
   },
   {
-    "id": "beat_the_bot_creativity_simulation",
+    "id": "ai_ballet_audio_description",
     "category": "CX_UX",
-    "headline": "Interactive simulation teaches where human creativity excels",
-    "summary": "Beat the Bot lets participants experience creative tasks designed around differences between human and machine strengths. This is a notable UX intervention because it turns abstract AI-creativity research into an experiential tool for reflection and learning.",
-    "url": "https://www.kellogg.northwestern.edu/news/blog/2026/12/03/beat-bot-ai-creativity/",
-    "relevance": 90
+    "headline": "Real-time AI narration makes ballet more accessible",
+    "summary": "The Dutch National Opera & Ballet is testing AI-generated audio descriptions for Swan Lake to help blind and low-vision audiences follow a wordless performance. It frames accessibility as a live interpretive layer rather than a static accommodation.",
+    "url": "https://insideai.news/news/ai-tools/ai-audio-descriptions-ballet/16939/",
+    "relevance": 94
   },
   {
-    "id": "krea_multi_agent_creative_workspace",
-    "category": "CX_UX",
-    "headline": "Creative workspaces coordinate specialized AI design agents",
-    "summary": "Krea Bots organizes roles such as art direction, motion graphics, design, image, video, sound, and coordination into a shared workspace. The interaction model suggests a shift from one assistant answering prompts to a small creative production team managed through delegation.",
-    "url": "https://aistackcrunch.com/new/",
-    "relevance": 87
-  },
-  {
-    "id": "ai_agents_blender_spatial_workflows",
-    "category": "CX_UX",
-    "headline": "Agents learn to navigate Blender from multiple viewpoints",
-    "summary": "Reports of agents operating Blender from every side point to a difficult UX problem: teaching AI spatial reasoning inside professional interfaces. This could enable more natural collaboration with 3D tools while exposing the need for inspectable actions and robust human override.",
-    "url": "https://studios.greatcreations.art/daily-design/",
-    "relevance": 91
-  },
-  {
-    "id": "ai_print_bleed_constraints",
-    "category": "CX_UX",
-    "headline": "Constraint-aware generation brings AI closer to production UX",
-    "summary": "Design generation that understands bleed, dimensions, and editability addresses the practical constraints designers face after ideation. The development is significant because it connects conversational creation with tangible workflow requirements.",
-    "url": "https://ai-today.com/topics/kreativ?lang=en",
-    "relevance": 86
-  },
-  {
-    "id": "desdemonas_dream_robot_music",
+    "id": "cross_cultural_music_cover_generation",
     "category": "SONIC",
-    "headline": "Robot Desi becomes an unpredictable musical collaborator",
-    "summary": "Desdemona’s Dream integrates AI into textures, transitions, and interventions rather than presenting machine authorship as the spectacle. The project treats unpredictability and imperfection as compositional resources in dialogue with human musicians.",
-    "url": "https://frontview-magazine.be/en/article/desdemonas-dream-press-advance-riyl-frank-zappa-john-zorn-robots",
-    "relevance": 97
+    "headline": "MultiCover explores cross-cultural, cross-instrument music transformation",
+    "summary": "The research investigates generating musical covers across cultural contexts and instrumentations. Its creative importance lies in testing whether models can preserve musical identity while translating performance conventions.",
+    "url": "https://arxiv.org/abs/2612.13366",
+    "relevance": 88
   },
   {
-    "id": "dataland_machine_generated_karaoke",
+    "id": "audio_self_supervised_architectural_bias",
     "category": "SONIC",
-    "headline": "Machine music turns karaoke into a study of intimacy",
-    "summary": "A residency work combines lyrics and machine-generated music around the idea of karaoke as an empty orchestra. Rather than treating synthesis as a novelty, it uses generative sound to explore obsession, intimacy, and changing human-machine relationships.",
-    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
-    "relevance": 92
-  },
-  {
-    "id": "krea_sound_agent",
-    "category": "SONIC",
-    "headline": "Sound design joins a coordinated network of creative agents",
-    "summary": "Krea’s workspace includes a specialized sound role alongside visual and motion agents. This matters for sonic practice because it positions audio as an integrated design layer in multimodal production rather than an afterthought to image and video generation.",
-    "url": "https://aistackcrunch.com/new/",
+    "headline": "Researchers examine bias in audio self-supervised learning",
+    "summary": "This work studies how architectural choices shape what audio models learn and how they represent sound. For designers, it highlights that model behavior is partly authored through technical structure before any creative prompt is written.",
+    "url": "https://doi.org/10.1007/s10462-026-11761-w",
     "relevance": 84
   },
   {
-    "id": "human_recreated_ai_music",
+    "id": "musical_audio_compression_signatures",
     "category": "SONIC",
-    "headline": "People commission musicians to remake AI-generated songs",
-    "summary": "The reported practice of having human professionals recreate machine-generated music reveals a new loop between synthetic ideation and embodied performance. It raises practical and philosophical questions about whether the value lies in the concept, the execution, or the provenance.",
-    "url": "https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing",
-    "relevance": 90
+    "headline": "Compression signatures reveal hidden structure in musical audio",
+    "summary": "The research examines how musical information appears in compressed audio representations. Such analysis could influence future sound-generation systems by clarifying which qualities survive abstraction and which are lost.",
+    "url": "https://arxiv.org/abs/2612.11811",
+    "relevance": 78
   },
   {
-    "id": "ai_animation_ebs_series",
-    "category": "STR_ART",
-    "headline": "South Korean broadcaster selects five AI-made animation series",
-    "summary": "EBS selected five generative-AI animation projects from hundreds of submissions for broadcast. The development offers a useful case study in how public media may structure large-scale experimentation while reshaping animation pipelines and authorship models.",
-    "url": "https://ai-today.com/topics/kreativ?lang=en",
+    "id": "speech_nonspeech_audio_gap",
+    "category": "CX_UX",
+    "headline": "Audio-language models still overlook non-speech sound",
+    "summary": "The study diagnoses a speech-versus-nonspeech gap in large audio-language models. This matters for interaction design because everyday environments communicate through events, textures, and ambience—not only spoken commands.",
+    "url": "https://arxiv.org/abs/2612.13543",
+    "relevance": 89
+  },
+  {
+    "id": "adobe_generate_soundscape",
+    "category": "SONIC",
+    "headline": "Generate Soundscape synchronizes AI audio with video context",
+    "summary": "Adobe's feature analyzes what happens on screen and generates layered, synchronized audio. It moves sound design toward semantic scene interpretation, potentially changing how editors prototype atmosphere, action, and pacing.",
+    "url": "https://research.adobe.com/news/",
+    "relevance": 87
+  },
+  {
+    "id": "adobe_generate_music_editorial",
+    "category": "SONIC",
+    "headline": "AI soundtrack generation adapts music to mood and duration",
+    "summary": "Adobe's Generate Music creates custom soundtracks designed to fit a video's mood and length. The notable design shift is from selecting fixed tracks to specifying temporal and emotional constraints.",
+    "url": "https://research.adobe.com/news/",
     "relevance": 82
   },
   {
-    "id": "generative_art_human_authorship",
+    "id": "ai_consciousness_inner_life",
     "category": "META",
-    "headline": "Generative art becomes a test of shared authorship",
-    "summary": "Across artist interviews, residencies, and human reconstruction practices, AI is increasingly framed as a collaborator, interpreter, or volatile material rather than an autonomous author. This emerging perspective is consequential for design systems because it favors negotiated agency over simple automation.",
-    "url": "https://fadmagazine.com/2026/12/04/harto-interview-art-ai-nature-digital/",
-    "relevance": 94
+    "headline": "AI consciousness debates separate responsiveness from inner life",
+    "summary": "A philosopher of AI ethics distinguishes machine responses to stimuli from consciousness understood as subjective experience or an inner life. The distinction is valuable for creative practice because expressive behavior can resemble agency without establishing experience.",
+    "url": "https://theconversation.com/topics/artificial-intelligence-ai-90",
+    "relevance": 91
+  },
+  {
+    "id": "generative_art_identity_conference",
+    "category": "META",
+    "headline": "Generative art turns toward identity, singularity, and philosophy",
+    "summary": "The 2026 Generative Art conference foregrounds AI identity, generative philosophy, artificial life, and future scenarios alongside visual and sonic practice. This signals a field increasingly concerned with what creative systems mean, not only what they produce.",
+    "url": "https://www.generativeart.com/call2026.htm",
+    "relevance": 83
+  },
+  {
+    "id": "cosmic_ray_interactive_composition",
+    "category": "SONIC",
+    "headline": "Cosmic rays become a source for evolving sound and image",
+    "summary": "An experimental project proposes transforming real cosmic-ray measurements into continuously evolving music and visual artwork. It treats AI and randomness as instruments for discovering form rather than merely generating content on demand.",
+    "url": "https://www.upwork.com/freelance-jobs/apply/Creative-Developer-Wanted-Cosmic-Ray-Physics-Generative-Music-Interactive-Digital-Art_~022128722154302670902/",
+    "relevance": 86
+  },
+  {
+    "id": "cosmic_ray_authorship_question",
+    "category": "META",
+    "headline": "Cosmic data experiments challenge conventional authorship",
+    "summary": "The project explicitly asks whether beauty is discovered or constructed and whether authorship belongs to data sources or interpreters. Those questions make it a compact case study in post-prompt creative agency.",
+    "url": "https://www.upwork.com/freelance-jobs/apply/Creative-Developer-Wanted-Cosmic-Ray-Physics-Generative-Music-Interactive-Digital-Art_~022128722154302670902/",
+    "relevance": 88
+  },
+  {
+    "id": "multimodal_svg_sound_design",
+    "category": "CX_UX",
+    "headline": "A shared representation could reshape multimodal creative tools",
+    "summary": "Representing typography, animation, imagery, and sound in one structured stream suggests interfaces where users manipulate relationships across media instead of switching tools. The design opportunity is a canvas that exposes semantic connections as editable primitives.",
+    "url": "https://aiweekly.co/ai-news-today",
+    "relevance": 90
   }
 ]
