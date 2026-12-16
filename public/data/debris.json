@@ -1,146 +1,66 @@
 [
   {
-    "id": "ai_ux_practitioner_tensions",
+    "id": "disability_inclusion_ai_teams",
     "category": "CX_UX",
-    "headline": "UX Work Gets Faster—but Human Judgment Still Wins",
-    "summary": "A survey of 521 UX practitioners finds that AI accelerates research, ideation, evaluation, and production while creating mixed feelings about quality, agency, and professional judgment. The findings underline a central design tension: AI can optimize workflows, but it struggles to understand human goals and context reliably.",
-    "url": "https://www.nngroup.com/articles/ai-in-ux-survey-26/",
-    "relevance": 91
-  },
-  {
-    "id": "ai_accessibility_expertise_gap",
-    "category": "CX_UX",
-    "headline": "AI-Generated Interfaces Still Need Accessibility Experts",
-    "summary": "Accessibility practitioners argue that AI-written code and automated testing cannot replace manual review or participation by disabled users. The issue is especially urgent as generative systems can reproduce inaccessible interaction patterns at scale.",
-    "url": "https://www.24a11y.com/",
+    "headline": "Study examines disability inclusion inside AI product teams",
+    "summary": "Interviews with 25 AI practitioners explore how team workflows and design artifacts can affect disabled users. It highlights accessibility as a core product-development responsibility, rather than a late-stage audit.",
+    "url": "https://dl.acm.org/doi/10.1609/aies.v8i2.36669",
     "relevance": 94
   },
   {
-    "id": "ai_breaking_the_web",
-    "category": "CX_UX",
-    "headline": "AI May Be Breaking the Web Faster Than It Fixes It",
-    "summary": "AI-powered assistive tools can help people navigate inaccessible websites, but generated content and automated overlays may introduce new barriers. This reframes accessibility as a systems-design problem rather than a feature that can be delegated to automation.",
-    "url": "https://www.24a11y.com/",
-    "relevance": 95
-  },
-  {
-    "id": "synthesized_user_research_design",
-    "category": "CX_UX",
-    "headline": "AI Designs Better from Synthesized Research Than Raw Comments",
-    "summary": "Recent UX research suggests that AI-generated designs improve when models receive synthesized findings and recommendations instead of unstructured user comments. The result points toward a new research-in-the-loop workflow in which human interpretation remains a crucial design layer.",
-    "url": "https://www.smashingmagazine.com/",
-    "relevance": 89
-  },
-  {
-    "id": "inclusive_ai_earsketch",
-    "category": "CX_UX",
-    "headline": "Blind Students Help Redesign AI Coding Assistants",
-    "summary": "Georgia Tech researchers worked with blind and visually impaired students using EarSketch, a coding-through-music platform. Their principles emphasize contextual help inside the programming environment and step-by-step guidance rather than answer dumping.",
-    "url": "https://news.research.gatech.edu/2026/12/03/georgia-tech-researchers-show-how-design-more-accessible-ai",
-    "relevance": 97
-  },
-  {
-    "id": "synthetic_users_exclusion",
-    "category": "CX_UX",
-    "headline": "Synthetic Users Can Erase People from UX Research",
-    "summary": "AI research tools risk modeling underrepresented groups poorly, including older users, disabled people, and non-Western audiences. The critique challenges the assumption that synthetic participants can stand in for lived experience.",
-    "url": "https://alexhogan.me/ux-design/ai-research-tools-accessibility-who-gets-left-out/",
-    "relevance": 94
-  },
-  {
-    "id": "nano_banana_local_editing",
-    "category": "STR_ART",
-    "headline": "Nano Banana 3 Treats Image Editing as Surgical Intervention",
-    "summary": "Google’s reported image model focuses on changing one object while preserving the rest of a composition and separating images into editable layers. This could shift generative design from wholesale regeneration toward precise, art-directable manipulation.",
-    "url": "https://innovationessence.com/tag/generative-ai/",
-    "relevance": 88
-  },
-  {
-    "id": "canva_cora_creative_agent",
-    "category": "STR_ART",
-    "headline": "Canva Rebuilds Its Creative AI Around One Design Agent",
-    "summary": "Canva’s Cora consolidates creative assistance into a single agent intended to support design production across workflows. Its significance lies less in automation alone than in the emerging model of an AI collaborator embedded directly inside a visual design system.",
-    "url": "https://innovationessence.com/tag/generative-ai/",
-    "relevance": 84
-  },
-  {
-    "id": "midjourney_v9_default",
-    "category": "STR_ART",
-    "headline": "Midjourney Makes Its Ninth Generation the Default Canvas",
-    "summary": "Midjourney’s reported move to make V9 the default reflects the normalization of increasingly capable image generation inside everyday creative practice. The design question becomes how artists maintain authorship and visual identity when the baseline tool changes continuously.",
-    "url": "https://www.lenko.io/collection/new-design-tools-and-releases-december-2026--874aaeb1-36a1-4740-a5cb-dc75d9b7823c",
-    "relevance": 78
-  },
-  {
-    "id": "spline_browser_path_tracer",
-    "category": "STR_ART",
-    "headline": "Browser-Based Path Tracing Pushes 3D Design Toward Real Time",
-    "summary": "Spline’s reported 2.5 release adds a browser path tracer, bringing more physically based rendering into an accessible web workflow. This compresses the gap between interactive prototyping and final visual output for designers working directly in the browser.",
-    "url": "https://www.lenko.io/collection/new-design-tools-and-releases-december-2026--874aaeb1-36a1-4740-a5cb-dc75d9b7823c",
-    "relevance": 83
-  },
-  {
-    "id": "ai_directed_hybrid_art",
-    "category": "STR_ART",
-    "headline": "Artist Uses Code, Suno, and a Personal LoRA as One Medium",
-    "summary": "Tetsu Okano’s project combines coding, music generation, and a LoRA trained on the artist’s own work, while retaining substantial hand-drawn intervention. It presents AI less as an autonomous image maker and more as a multi-tool material directed through personal authorship.",
-    "url": "https://aipopdb.com/news/tag/generative-ai",
-    "relevance": 96
-  },
-  {
-    "id": "ai_art_editorial_failure",
-    "category": "META",
-    "headline": "An AI-Made Book Cover Triggers a Publishing Reckoning",
-    "summary": "A publisher withdrew artwork for a book after readers identified it as AI-generated and acknowledged failures in review. The episode exposes how provenance, disclosure, and editorial responsibility are becoming part of creative quality control.",
-    "url": "https://aipopdb.com/news/tag/generative-ai",
-    "relevance": 91
-  },
-  {
-    "id": "personalized_home_decor_ai",
-    "category": "STR_ART",
-    "headline": "Generative AI Turns Home Décor into Prompted Personal Expression",
-    "summary": "Neon Earth introduced a design experience allowing shoppers to create original décor from text prompts. Although commercial in form, the model is notable for moving generative creativity from screen-based artifacts into personalized physical environments.",
-    "url": "https://apnews.com/press-release/marketersmedia/press-release-86010ddb372db7b64f7c2f16ce8b1122",
-    "relevance": 73
-  },
-  {
-    "id": "competing_models_creative_studio",
-    "category": "STR_ART",
-    "headline": "Creative Workflows Become Model-Agnostic",
-    "summary": "Hue.AI’s studio places multiple image and video generation models behind one creative workflow. The broader design implication is a shift from learning one model’s aesthetic to orchestrating competing systems according to task, style, and controllability.",
-    "url": "https://markets.financialcontent.com/worldnow.kotv/article/newsfile-2026-12-12-hueai-launches-new-creative-studio-built-around-competing-ai-models",
-    "relevance": 81
-  },
-  {
-    "id": "ai_music_learning_accessibility",
+    "id": "lyria_4_studio_coproduction",
     "category": "SONIC",
-    "headline": "Music Coding Becomes a Test Bed for Inclusive AI",
-    "summary": "The EarSketch research demonstrates how music-making can provide a concrete environment for designing more accessible AI assistance. Contextual, progressive guidance may help learners create sound while developing computational agency rather than merely consuming generated output.",
-    "url": "https://news.research.gatech.edu/2026/12/03/georgia-tech-researchers-show-how-design-more-accessible-ai",
-    "relevance": 95
-  },
-  {
-    "id": "suno_personal_style_workflow",
-    "category": "SONIC",
-    "headline": "Personal Style Becomes Training Material for Hybrid Sound Art",
-    "summary": "The HIJURA SCARLET GEAR project reportedly combines Suno with code and a LoRA trained on the artist’s own visual practice. Its importance is conceptual: creative identity becomes a dataset that can cross between image, sound, and procedural direction.",
-    "url": "https://aipopdb.com/news/tag/generative-ai",
-    "relevance": 92
-  },
-  {
-    "id": "ai_creative_authorship",
-    "category": "META",
-    "headline": "The Artist as Director, Editor, and Dataset",
-    "summary": "Recent hybrid projects suggest that authorship is moving away from direct execution toward selection, prompting, training, editing, and orchestration. This does not resolve debates about originality, but it offers a more precise vocabulary for describing AI-assisted creative labor.",
-    "url": "https://aipopdb.com/news/tag/generative-ai",
+    "headline": "Lyria 4 shifts music AI toward studio co-production",
+    "summary": "Google DeepMind’s model supports building songs from personal audio, revising sections, and swapping stems without restarting. That moves the interaction from one-shot generation toward iterative, arrangement-aware creative control.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
     "relevance": 93
   },
   {
-    "id": "accessibility_as_ai_governance",
+    "id": "flow_music_stem_editing",
+    "category": "SONIC",
+    "headline": "Flow Music adds stem-level edits and audio references",
+    "summary": "The new workflow lets creators use audio references, turn hummed melodies into instruments, and edit individual stems. Its emphasis on preserving and revising musical intent offers a more hands-on model for human–AI collaboration.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+    "relevance": 90
+  },
+  {
+    "id": "cosmoscape_sonic_microcosms",
+    "category": "SONIC",
+    "headline": "Cosmoscape turns an artist’s sound archive into a playable world",
+    "summary": "Seungsoon Park’s project combines generative AI trained on his music and soundscapes with spatial computing and an interactive audiovisual interface. It treats sound as material for exploration, not merely a soundtrack to generated imagery.",
+    "url": "https://www.inavateapac.com/news/article/av-artist-seungsoon-park-sparks-wonder-with-cosmoscapes-playable-sonic-microcosms",
+    "relevance": 91
+  },
+  {
+    "id": "flow_multishot_creative_agent",
+    "category": "STR_ART",
+    "headline": "Flow agent coordinates visuals, voice, and music in one production",
+    "summary": "Google Flow’s agent can help plan shot lists and create visuals, voiceovers, motion graphics, and synchronized music for short videos. The notable design question is how a multi-step agent can speed production while leaving creative decisions with the maker.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "relevance": 79
+  },
+  {
+    "id": "canva_dream_lab_multimodal_workspace",
+    "category": "STR_ART",
+    "headline": "Dream Lab brings image, video, and audio generation together",
+    "summary": "Canva’s rebuilt workspace connects still-image generation, image-to-video, music, and sound effects in one creative flow. The integration points toward multimodal tools organized around a project journey rather than isolated model demos.",
+    "url": "https://petapixel.com/2026/12/15/canva-relaunches-dream-lab-for-ai-video-generation/",
+    "relevance": 73
+  },
+  {
+    "id": "ux_practitioners_ai_tradeoffs",
+    "category": "CX_UX",
+    "headline": "UX practitioners say AI speeds work but leaves hard judgment to people",
+    "summary": "A survey of 521 UX practitioners finds AI can accelerate tasks such as accessibility checks, while contextual critique remains difficult to delegate reliably. The findings underline the gap between automating design work and understanding human goals.",
+    "url": "https://www.nngroup.com/articles/ai-in-ux-survey-26/",
+    "relevance": 82
+  },
+  {
+    "id": "generative_art_ga2026_identity",
     "category": "META",
-    "headline": "Accessibility Is Becoming an AI Governance Problem",
-    "summary": "The accessibility debate shows that model quality cannot be separated from whose needs are represented in training data, evaluation, and product design. Human testing and disabled participation function not only as UX practices but as mechanisms for distributing technological power.",
-    "url": "https://www.24a11y.com/",
-    "relevance": 98
+    "headline": "Generative art conference puts interpretation and identity at center",
+    "summary": "The GA2026 program frames creativity through subjectivity, transformation, and identity, including work on representing human interpretation with AI tools. That focus challenges the idea that generative output alone captures what makes a work creative.",
+    "url": "https://cagliariturismo.comune.cagliari.it/sites/default/files/file_img_cagliari/GenerativeArt.pdf",
+    "relevance": 77
   }
 ]
