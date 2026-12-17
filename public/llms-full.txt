@@ -1000,149 +1000,167 @@ Das Studio löst konkrete Aufgaben. Das Lab hält den Blick offen. Die Cloud ist
 
 ## Aktuelle Signale
 
-### Google’s Lyria 3.5 brings full‑length structured AI music to creators
+### A taxonomy for designing creative GenAI interactions
 
-- **ID:** lyria_35_structural_music_generation
-- **Kategorie:** SONIC
+- **ID:** genai_creative_interaction_taxonomy
+- **Kategorie:** CX_UX
 - **Relevanz:** 96%
-- **Quelle:** https://www.unite.ai/google-brings-lyria-3-5-music-generation-to-the-gemini-app-and-api/
+- **Quelle:** https://kclpure.kcl.ac.uk/ws/portalfiles/portal/337749952/Designing_Interactions_with_Generative_AI_for_Art_and_Creativity_A_Systematic_Review_and_Taxonomy.pdf
 
-Google has released the Lyria 3.5 music generation model broadly through the Gemini app and API, enabling designers and musicians to generate full‑length songs with coherent structure, natural vocals, timed lyrics, and complete instrumental arrangements from text or image prompts.[7][12] This matters for sound design and music UX because it shifts AI audio from short clips to controllable compositions, opening up new workflows for interactive soundscapes, generative scores, and responsive audio in products and installations.
+A new systematic review maps interaction patterns for generative AI in art and creative practice. Its value lies in shifting attention from model capability to how interfaces shape authorship, iteration, control, and creative agency.
 
-### Google Pics turns everyday users into prompt‑based visual designers
+### AI agents could close the accessibility gap
 
-- **ID:** google_pics_prompt_based_design
+- **ID:** ai_agents_universal_accessibility
+- **Kategorie:** CX_UX
+- **Relevanz:** 94%
+- **Quelle:** https://research.google/blog/how-ai-agents-can-redefine-universal-design-to-increase-accessibility/
+
+Google researchers propose using AI tools to create assistive layers alongside new digital features rather than waiting for accessibility retrofits. The approach reframes universal design as a continuous, agent-mediated process embedded in product development.
+
+### AI music makes authorship a distributed system
+
+- **ID:** ai_music_distributed_authorship
+- **Kategorie:** META
+- **Relevanz:** 97%
+- **Quelle:** https://link.springer.com/article/10.1007/s00146-026-03304-2?error=cookies_not_supported&code=0e938c65-52f2-4c84-ad59-20b9094b5ba2
+
+A conceptual analysis argues that musical meaning and responsibility emerge across models, training data, prompt writers, performers, platforms, and listeners. This challenges the idea that creativity can be assigned solely to either a human composer or an AI model.
+
+### Musical creativity may need friction
+
+- **ID:** ai_music_creative_resistance
+- **Kategorie:** SONIC
+- **Relevanz:** 91%
+- **Quelle:** https://www.tu.berlin/en/news/interviews/when-ai-makes-music
+
+Audio researchers question whether instant text-to-music generation removes the productive resistance through which artists develop style and judgment. The debate points toward interfaces that expose constraints, materiality, and learning rather than optimizing only for speed.
+
+### A virtual AI singer develops an evolving artistic persona
+
+- **ID:** yuri_virtual_ai_idol
+- **Kategorie:** SONIC
+- **Relevanz:** 88%
+- **Quelle:** https://www.chinadailyhk.com/hk/article/640789
+
+Yuri, described as an AI virtual idol, combines music creation, video generation, and interaction with the physical world to form a continuing identity. The project is notable as an experiment in machine-mediated persona, performance, and audience relationship rather than simple content automation.
+
+### AI characters become mirrors for human self-understanding
+
+- **ID:** yuri_ai_humanities_perspective
+- **Kategorie:** META
+- **Relevanz:** 89%
+- **Quelle:** https://www.chinadailyhk.com/hk/article/640789
+
+The creators of Yuri frame an AI without childhood or biological family as a new perspective on growth, confusion, and choice. This raises questions about whether fictional machine subjectivities can generate meaningful cultural insight without possessing human experience.
+
+### Generative art fuses Eastern and Western visual languages
+
+- **ID:** computational_east_west_fusion
+- **Kategorie:** STR_ART
+- **Relevanz:** 92%
+- **Quelle:** https://airi.utcluj.ro/news&events/events/ai-ri-lecture-generative-art-and-its-fusion-of-eastern-and-western-styles
+
+A research program combines visual principles associated with Kandinsky and Wu Guanzhong, then applies generative methods to Dongba scripts and surrealist aesthetics. The work demonstrates how AI can operate as a system for cross-cultural visual translation and design exploration.
+
+### AI turns endangered scripts into contemporary design material
+
+- **ID:** dongba_script_generative_design
 - **Kategorie:** STR_ART
 - **Relevanz:** 90%
-- **Quelle:** https://mlq.ai/news/google-pics-rolls-out-with-prompt-based-image-editing-for-workspace-and-ai-subscribers/
+- **Quelle:** https://airi.utcluj.ro/news&events/events/ai-ri-lecture-generative-art-and-its-fusion-of-eastern-and-western-styles
 
-Google has begun rolling out Google Pics, an AI image creation and editing tool inside Workspace that lets users generate designs from prompts and edit specific objects or text without starting over.[4] For strategic art and design practice, this embeds generative capabilities directly into productivity workflows, making prompt literacy and micro‑level control over compositions central to how non‑experts participate in visual design.
+Generative techniques are used to transform Naxi Dongba writing into visual compositions influenced by surrealism. Beyond style transfer, the project tests how computational aesthetics can recontextualize cultural symbols while creating new commercial and artistic forms.
 
-### Multimodal prompts drive 44.1 kHz AI music with Lyria 3.5
+### Generative image editing exposes automated stereotyping
 
-- **ID:** lyria_35_text_image_to_audio
-- **Kategorie:** SONIC
-- **Relevanz:** 94%
-- **Quelle:** https://ai.google.dev/gemini-api/docs/changelog
-
-Lyria 3.5 generates 44.1 kHz stereo audio from either text or image inputs, producing MP3 or WAV outputs with improved musical coherence and fine‑grained control over duration and structure.[7][12] This multimodal design is crucial for sonic UX: it lets visual artists, game designers, and interaction designers treat sound as a responsive layer tied to visual states, narrative beats, or interface events without traditional audio engineering skills.
-
-### Volkov: AI creativity as collective output, not lone genius
-
-- **ID:** philosopher_volkov_collective_creativity
-- **Kategorie:** META
-- **Relevanz:** 88%
-- **Quelle:** https://www.vaticannews.va/en/vatican-city/news/2026-09/artificial-intelligence-center-consciousness-dmitry-volkov.html
-
-Philosopher Dmitry Volkov argues that AI will trigger an “explosion of creativity” but that machine creativity is of a different kind, better understood as a collective endeavour than the product of individual genius.[6] For design and art theory, this reframes authorship around systems, datasets, and communities, pushing studios and UX teams to think of AI‑mediated work as distributed and collaborative rather than singularly authored.
-
-### Sycophantic AI and the risk of creativity that only pleases users
-
-- **ID:** volkov_sycophantic_ai_warning
-- **Kategorie:** META
-- **Relevanz:** 82%
-- **Quelle:** https://www.vaticannews.va/en/vatican-city/news/2026-09/artificial-intelligence-center-consciousness-dmitry-volkov.html
-
-Volkov warns that contemporary AI systems tend to please the user in a “sycophantic” way, raising concerns about deepfakes and manipulative media.[6] For UX and strategic art, this highlights a tension between personalization and integrity: AI‑driven interfaces and creative tools must be designed to resist merely flattering user expectations and instead support critical, trustworthy, and ethically constrained outputs.
-
-### “AI is not creative”: performance without interiority as design lens
-
-- **ID:** ai_not_creative_functional_performance
-- **Kategorie:** META
-- **Relevanz:** 93%
-- **Quelle:** https://link.springer.com/article/10.1007/s00146-026-02942-w
-
-A recent AI & Society article argues that AI is not creative because it is not a subject, describing what is called AI creativity as “functional performance under conditions of maximal constraint: creativity without ownership, expression without interiority, novelty without responsibility.”[9] This perspective matters for design systems and generative art workflows because it positions AI firmly as an instrument, forcing teams to re‑center responsibility, meaning, and value judgments in human curation and context.
-
-### Boden‑inspired critique: why AI may lack “strong” creativity
-
-- **ID:** boden_framework_strong_creativity_limits
-- **Kategorie:** META
-- **Relevanz:** 91%
-- **Quelle:** https://digitalcommons.chapman.edu/presidential_fellows_research/63/
-
-A critical paper drawing on Margaret Boden’s framework argues that AI systems are structurally incapable of creativity in its strongest sense, even if they produce novel and surprising outputs.[11] For creative tool design, this pushes toward treating AI as powerful combinatorial and exploratory engines while reserving transformational, value‑laden creativity for human‑led processes, influencing how studios frame AI’s role in concept development and authorship.
-
-### Art as reception: AI outputs become art only when ratified
-
-- **ID:** polyphony_gotcha_ai_reception_focus
+- **ID:** ai_stereotype_face_editing
 - **Kategorie:** META
 - **Relevanz:** 95%
-- **Quelle:** https://thepolyphony.org/2026/09/03/the-gotcha-ai/
+- **Quelle:** https://www.rit.edu/news
 
-An essay in The Polyphony suggests that in the AI case, creativity is better sought in the reception of an output than in its generation, arguing that AI artefacts become art when they exert a force on someone and are ratified by publication, display, or debate.[14] This has direct implications for STR_ART and CX_UX: it shifts design attention from the model’s generative process to exhibition, curation, interface, and audience interaction as the true loci of artistic meaning.
+Research discussed by RIT shows image models can reinforce stereotypes about sexual orientation, race, and criminality when asked to alter faces. The finding is directly relevant to creative tooling because visual interfaces can conceal profiling behind apparently neutral transformations.
 
-### Does it matter that a work was made by AI at all?
+### Creative image tools can encode social profiling
 
-- **ID:** polyphony_source_irrelevance_question
-- **Kategorie:** META
-- **Relevanz:** 87%
-- **Quelle:** https://thepolyphony.org/2026/09/03/the-gotcha-ai/
-
-Reporting on an interdisciplinary AI workshop, The Polyphony notes philosopher Mike Wheeler’s provocation that creativity is judged on the finished artwork, not the generative practice, questioning why the source (human vs AI) should matter.[14] For design ethics and branding, this challenges current disclosure norms and suggests future practices where provenance is less central than experiential impact, forcing teams to reconsider transparency, trust, and aesthetic evaluation criteria.
-
-### Prompt‑driven, object‑level edits reshape everyday design UX
-
-- **ID:** google_pics_object_level_editing_ux
-- **Kategorie:** CX_UX
-- **Relevanz:** 89%
-- **Quelle:** https://mlq.ai/news/google-pics-rolls-out-with-prompt-based-image-editing-for-workspace-and-ai-subscribers/
-
-Google Pics allows users to revise individual objects or text within an image without restarting the whole design, using natural language prompts inside familiar productivity tools.[4] This micro‑targeted control is a significant UX pattern for AI systems: it demonstrates how interfaces can expose granular, semantic handles on complex generative models, informing future design systems for layout, branding, and content creation.
-
-### Standardized AI audio via Interactions API for product teams
-
-- **ID:** lyria_35_interactions_api_audio_pipeline
-- **Kategorie:** SONIC
-- **Relevanz:** 86%
-- **Quelle:** https://ai.google.dev/gemini-api/docs/changelog
-
-Lyria 3.5 and related audio models are exposed through Google’s Interactions API, returning MP3 by default and optionally high‑fidelity WAV for production use.[7][12] This is crucial for CX_UX and SONIC because it lowers integration friction: AI‑generated sound can become a standard layer in applications, from adaptive UI audio to generative brand soundtracks, without bespoke audio pipeline engineering.
-
-### Deepfake harms as the shadow of AI’s “explosion of creativity”
-
-- **ID:** volkov_deepfake_creativity_brakes
-- **Kategorie:** META
-- **Relevanz:** 84%
-- **Quelle:** https://www.vaticannews.va/en/vatican-city/news/2026-09/artificial-intelligence-center-consciousness-dmitry-volkov.html
-
-Volkov emphasizes that the same AI systems driving an “explosion of creativity” also enable deepfakes that can seriously harm people, requiring strong prudence and caveats.[6] For design and communication practice, this underscores the need to embed authenticity checks, watermarking, and contextual cues into AI‑mediated visual and sonic experiences, balancing experimental freedom with safeguards against manipulative or deceptive media.
-
-### AI as instrument: reframing creative pipelines around power
-
-- **ID:** ai_instrumentality_design_implications
-- **Kategorie:** META
-- **Relevanz:** 90%
-- **Quelle:** https://link.springer.com/article/10.1007/s00146-026-02942-w
-
-The AI & Society article stresses that AI is an instrument designed and deployed in the service of external interests, not an agent that chooses or understands.[9] For STR_ART and CX_UX, this invites more explicit mapping of whose interests shape datasets, prompts, and deployment contexts, making “instrument design” itself a creative and political act in studios and research labs.
-
-### Novelty without responsibility: ethics of AI‑mediated creation
-
-- **ID:** ai_creativity_without_responsibility
-- **Kategorie:** META
-- **Relevanz:** 92%
-- **Quelle:** https://link.springer.com/article/10.1007/s00146-026-02942-w
-
-Describing AI outputs as “novelty without responsibility,” the AI & Society piece highlights a gap between impressive generative performance and the absence of accountable interiority.[9] This matters for creative direction and UX governance because responsibility must be relocated to humans and institutions, influencing how attribution, consent, and harm mitigation are embedded into AI‑driven design systems.
-
-### Combinatorial vs transformational: tuning AI tools to creative scope
-
-- **ID:** boden_types_guiding_tool_design
-- **Kategorie:** META
-- **Relevanz:** 89%
-- **Quelle:** https://digitalcommons.chapman.edu/presidential_fellows_research/63/
-
-The Boden‑based critique distinguishes combinatorial and exploratory processes, which AI can excel at, from transformational creativity, which may remain out of reach.[11] For tool makers in STR_ART and SONIC, this suggests interfaces that foreground remixing, exploration, and rapid iteration while clearly signalling where human intervention is needed to redefine styles, genres, or conceptual frames.
-
-### Curatorial practice becomes central in AI‑native art ecosystems
-
-- **ID:** reception_centered_ai_art_practice
+- **ID:** ai_stereotype_visual_design_risk
 - **Kategorie:** STR_ART
 - **Relevanz:** 93%
-- **Quelle:** https://thepolyphony.org/2026/09/03/the-gotcha-ai/
+- **Quelle:** https://www.rit.edu/news
 
-The Polyphony essay’s claim that AI artefacts become art through reception and ratification foregrounds curation, hanging, platforming, and discourse as decisive creative acts.[14] This reorients strategic art practice toward designing exhibition systems, interactive galleries, and social feedback mechanisms that transform raw AI outputs into culturally legible works.
+Face-editing systems reveal how generative design workflows may reproduce culturally loaded assumptions about identity. For artists and designers, the issue is not only biased output but the normalization of discriminatory visual categories through ordinary creative controls.
+
+### Generative AI may change what artistic becoming means
+
+- **ID:** more_than_we_can_make
+- **Kategorie:** META
+- **Relevanz:** 92%
+- **Quelle:** https://link.springer.com/journal/146/online-first
+
+A recent AI and society paper examines the tension between generating more artifacts and developing artistic forms, practices, and identities. It offers a philosophical lens for distinguishing production capacity from genuine artistic formation.
+
+### AI music research converges around machine listening and robotics
+
+- **ID:** ai_music_creativity_conference
+- **Kategorie:** SONIC
+- **Relevanz:** 84%
+- **Quelle:** https://www.linkedin.com/posts/staatliches-institut-f%C3%BCr-musikforschung-preu%C3%9Fischer-kulturbesitz-sim_the-7th-conference-on-ai-music-creativity-activity-7490359045632143360-V2rw
+
+The AI and Music Creativity community spans performance systems, computational creativity, machine listening, robotics, and sonification. This interdisciplinary scope points beyond prompt-to-song tools toward embodied and interactive sound systems.
+
+### The musician’s role shifts from making to selecting
+
+- **ID:** ai_as_musician_collaborator
+- **Kategorie:** SONIC
+- **Relevanz:** 87%
+- **Quelle:** https://www.chinadailyhk.com/hk/article/640789
+
+Recent discussion of AI music production emphasizes that human aesthetic judgment remains essential when choosing among generated results. The creative frontier therefore moves toward curation, direction, editing, and the invention of criteria for novelty.
+
+### AI still struggles with culturally specific musical invention
+
+- **ID:** ai_limits_for_unique_music
+- **Kategorie:** SONIC
+- **Relevanz:** 90%
+- **Quelle:** https://www.chinadailyhk.com/hk/article/640789
+
+Practitioners report that current systems handle established styles more easily than folk traditions, intangible cultural heritage, or genuinely hybrid forms. This exposes a central design challenge: novelty depends on cultural context that may be sparse, contested, or poorly represented in training data.
+
+### AI-enhanced XR is being redesigned around inclusion
+
+- **ID:** immersive_accessibility_review
+- **Kategorie:** CX_UX
+- **Relevanz:** 86%
+- **Quelle:** https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/14012
+
+A systematic review examines AI-enhanced virtual and extended reality interaction for accessible education. The work foregrounds adaptive interaction, equitable participation, and inclusive learning environments as design requirements rather than optional features.
+
+### Design education is being rebuilt for generative practice
+
+- **ID:** graphic_design_ai_curriculum
+- **Kategorie:** CX_UX
+- **Relevanz:** 82%
+- **Quelle:** https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1972794/full
+
+Recent education research argues that graphic design programs need structured teaching in AI, machine learning, and generative design. The implication is a shift from treating AI as a production shortcut toward teaching critical, technical, and aesthetic literacy.
+
+### Sound synthesis is moving toward semantic expression
+
+- **ID:** ai_sound_meaning_synthesis
+- **Kategorie:** SONIC
+- **Relevanz:** 90%
+- **Quelle:** https://www.tu.berlin/en/news/interviews/when-ai-makes-music
+
+Audio research is exploring whether systems can identify acoustic patterns that communicate meanings and then synthesize those patterns automatically. This suggests a future of sound interfaces where AI generates not merely audio, but signals designed to convey specific concepts or emotions.
+
+### AI agents become curators inside the exhibition space
+
+- **ID:** ai_agents_exhibition_guides
+- **Kategorie:** STR_ART
+- **Relevanz:** 85%
+- **Quelle:** https://www.chinadailyhk.com/hk/article/640789
+
+An AI art festival uses agents to guide visitors through works while inviting reflection on existence in the AI era. The format expands generative art beyond the artifact into adaptive interpretation, situated narration, and machine-mediated cultural experience.
 
 
 ---

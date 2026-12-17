@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-30T00:00:00+02:00",
+  "generatedAt": "2026-10-12T00:00:00+02:00",
   "site": {
     "name": "ShapeNeural",
     "legalName": "ShapeNeural",
@@ -96,7 +96,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=page&slug=home"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "OfferCatalog",
@@ -248,7 +248,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/leistungen": {
       "title": "KI-Beratung, Automatisierung & Prototypen | ShapeNeural",
@@ -333,7 +333,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=page&slug=leistungen"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -548,7 +548,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/projekte": {
       "title": "KI-Projekte & digitale Produkte | ShapeNeural Portfolio",
@@ -633,7 +633,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=page&slug=projekte"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -675,7 +675,7 @@
                   "applicationCategory": "BLOCKCHAIN",
                   "operatingSystem": "Web",
                   "dateCreated": "2024",
-                  "dateModified": "2026-09-30",
+                  "dateModified": "2026-10-12",
                   "inLanguage": [
                     "de-DE",
                     "en-GB"
@@ -753,7 +753,7 @@
                   "applicationCategory": "BIOMETRIC AI",
                   "operatingSystem": "Web",
                   "dateCreated": "2024",
-                  "dateModified": "2026-09-30",
+                  "dateModified": "2026-10-12",
                   "inLanguage": [
                     "de-DE",
                     "en-GB"
@@ -825,7 +825,7 @@
                   "applicationCategory": "AI ANALYSIS",
                   "operatingSystem": "Web",
                   "dateCreated": "2025",
-                  "dateModified": "2026-09-30",
+                  "dateModified": "2026-10-12",
                   "inLanguage": [
                     "de-DE",
                     "en-GB"
@@ -897,7 +897,7 @@
                   "applicationCategory": "REGIONAL AI EVIDENCE",
                   "operatingSystem": "Web",
                   "dateCreated": "2026",
-                  "dateModified": "2026-09-30",
+                  "dateModified": "2026-10-12",
                   "inLanguage": [
                     "de-DE",
                     "en-GB"
@@ -969,7 +969,7 @@
                   "applicationCategory": "CRYPTO EDUCATION",
                   "operatingSystem": "Web",
                   "dateCreated": "2023",
-                  "dateModified": "2026-09-30",
+                  "dateModified": "2026-10-12",
                   "inLanguage": [
                     "de-DE",
                     "en-GB"
@@ -1041,7 +1041,7 @@
                   "applicationCategory": "AI PLATFORM",
                   "operatingSystem": "Web",
                   "dateCreated": "2025",
-                  "dateModified": "2026-09-30",
+                  "dateModified": "2026-10-12",
                   "inLanguage": [
                     "de-DE",
                     "en-GB"
@@ -1113,7 +1113,7 @@
                   "applicationCategory": "GENERATIVE AI",
                   "operatingSystem": "Web",
                   "dateCreated": "2025",
-                  "dateModified": "2026-09-30",
+                  "dateModified": "2026-10-12",
                   "inLanguage": [
                     "de-DE",
                     "en-GB"
@@ -1171,14 +1171,14 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/lab": {
       "title": "Applied AI Research & Signal Cloud | ShapeNeural Lab",
       "description": "Das ShapeNeural Lab sammelt belegte KI-Signale, verbindet technologische und gesellschaftliche Entwicklungen und leitet bessere Produktfragen ab.",
       "markdown": "/studio/lab.md",
       "jsonld": "/studio/lab.jsonld",
-      "fallbackHtml": "<main class=\"seo-fallback\" data-machine-readable=\"true\"><header><p>SHAPENEURAL / MASCHINENLESBARE SEITENFASSUNG</p><h1>Applied AI Research &amp; Signal Cloud | ShapeNeural Lab</h1><p>Das ShapeNeural Lab sammelt belegte KI-Signale, verbindet technologische und gesellschaftliche Entwicklungen und leitet bessere Produktfragen ab.</p></header><section><h2>Signal Cloud</h2><p>Das Lab ist kein Newsfeed und kein Wahrheitsautomat. Relevanz ist eine Arbeitshypothese; jedes Signal bleibt mit seiner Quelle verbunden.</p><article><h3>Google’s Lyria 3.5 brings full‑length structured AI music to creators</h3><p>SONIC · 96%</p><p>Google has released the Lyria 3.5 music generation model broadly through the Gemini app and API, enabling designers and musicians to generate full‑length songs with coherent structure, natural vocals, timed lyrics, and complete instrumental arrangements from text or image prompts.[7][12] This matters for sound design and music UX because it shifts AI audio from short clips to controllable compositions, opening up new workflows for interactive soundscapes, generative scores, and responsive audio in products and installations.</p><a href=\"https://www.unite.ai/google-brings-lyria-3-5-music-generation-to-the-gemini-app-and-api/\" rel=\"nofollow\">Quelle</a></article><article><h3>Google Pics turns everyday users into prompt‑based visual designers</h3><p>STR_ART · 90%</p><p>Google has begun rolling out Google Pics, an AI image creation and editing tool inside Workspace that lets users generate designs from prompts and edit specific objects or text without starting over.[4] For strategic art and design practice, this embeds generative capabilities directly into productivity workflows, making prompt literacy and micro‑level control over compositions central to how non‑experts participate in visual design.</p><a href=\"https://mlq.ai/news/google-pics-rolls-out-with-prompt-based-image-editing-for-workspace-and-ai-subscribers/\" rel=\"nofollow\">Quelle</a></article><article><h3>Multimodal prompts drive 44.1 kHz AI music with Lyria 3.5</h3><p>SONIC · 94%</p><p>Lyria 3.5 generates 44.1 kHz stereo audio from either text or image inputs, producing MP3 or WAV outputs with improved musical coherence and fine‑grained control over duration and structure.[7][12] This multimodal design is crucial for sonic UX: it lets visual artists, game designers, and interaction designers treat sound as a responsive layer tied to visual states, narrative beats, or interface events without traditional audio engineering skills.</p><a href=\"https://ai.google.dev/gemini-api/docs/changelog\" rel=\"nofollow\">Quelle</a></article><article><h3>Volkov: AI creativity as collective output, not lone genius</h3><p>META · 88%</p><p>Philosopher Dmitry Volkov argues that AI will trigger an “explosion of creativity” but that machine creativity is of a different kind, better understood as a collective endeavour than the product of individual genius.[6] For design and art theory, this reframes authorship around systems, datasets, and communities, pushing studios and UX teams to think of AI‑mediated work as distributed and collaborative rather than singularly authored.</p><a href=\"https://www.vaticannews.va/en/vatican-city/news/2026-09/artificial-intelligence-center-consciousness-dmitry-volkov.html\" rel=\"nofollow\">Quelle</a></article><article><h3>Sycophantic AI and the risk of creativity that only pleases users</h3><p>META · 82%</p><p>Volkov warns that contemporary AI systems tend to please the user in a “sycophantic” way, raising concerns about deepfakes and manipulative media.[6] For UX and strategic art, this highlights a tension between personalization and integrity: AI‑driven interfaces and creative tools must be designed to resist merely flattering user expectations and instead support critical, trustworthy, and ethically constrained outputs.</p><a href=\"https://www.vaticannews.va/en/vatican-city/news/2026-09/artificial-intelligence-center-consciousness-dmitry-volkov.html\" rel=\"nofollow\">Quelle</a></article><article><h3>“AI is not creative”: performance without interiority as design lens</h3><p>META · 93%</p><p>A recent AI &amp; Society article argues that AI is not creative because it is not a subject, describing what is called AI creativity as “functional performance under conditions of maximal constraint: creativity without ownership, expression without interiority, novelty without responsibility.”[9] This perspective matters for design systems and generative art workflows because it positions AI firmly as an instrument, forcing teams to re‑center responsibility, meaning, and value judgments in human curation and context.</p><a href=\"https://link.springer.com/article/10.1007/s00146-026-02942-w\" rel=\"nofollow\">Quelle</a></article><article><h3>Boden‑inspired critique: why AI may lack “strong” creativity</h3><p>META · 91%</p><p>A critical paper drawing on Margaret Boden’s framework argues that AI systems are structurally incapable of creativity in its strongest sense, even if they produce novel and surprising outputs.[11] For creative tool design, this pushes toward treating AI as powerful combinatorial and exploratory engines while reserving transformational, value‑laden creativity for human‑led processes, influencing how studios frame AI’s role in concept development and authorship.</p><a href=\"https://digitalcommons.chapman.edu/presidential_fellows_research/63/\" rel=\"nofollow\">Quelle</a></article><article><h3>Art as reception: AI outputs become art only when ratified</h3><p>META · 95%</p><p>An essay in The Polyphony suggests that in the AI case, creativity is better sought in the reception of an output than in its generation, arguing that AI artefacts become art when they exert a force on someone and are ratified by publication, display, or debate.[14] This has direct implications for STR_ART and CX_UX: it shifts design attention from the model’s generative process to exhibition, curation, interface, and audience interaction as the true loci of artistic meaning.</p><a href=\"https://thepolyphony.org/2026/09/03/the-gotcha-ai/\" rel=\"nofollow\">Quelle</a></article><article><h3>Does it matter that a work was made by AI at all?</h3><p>META · 87%</p><p>Reporting on an interdisciplinary AI workshop, The Polyphony notes philosopher Mike Wheeler’s provocation that creativity is judged on the finished artwork, not the generative practice, questioning why the source (human vs AI) should matter.[14] For design ethics and branding, this challenges current disclosure norms and suggests future practices where provenance is less central than experiential impact, forcing teams to reconsider transparency, trust, and aesthetic evaluation criteria.</p><a href=\"https://thepolyphony.org/2026/09/03/the-gotcha-ai/\" rel=\"nofollow\">Quelle</a></article><article><h3>Prompt‑driven, object‑level edits reshape everyday design UX</h3><p>CX_UX · 89%</p><p>Google Pics allows users to revise individual objects or text within an image without restarting the whole design, using natural language prompts inside familiar productivity tools.[4] This micro‑targeted control is a significant UX pattern for AI systems: it demonstrates how interfaces can expose granular, semantic handles on complex generative models, informing future design systems for layout, branding, and content creation.</p><a href=\"https://mlq.ai/news/google-pics-rolls-out-with-prompt-based-image-editing-for-workspace-and-ai-subscribers/\" rel=\"nofollow\">Quelle</a></article><article><h3>Standardized AI audio via Interactions API for product teams</h3><p>SONIC · 86%</p><p>Lyria 3.5 and related audio models are exposed through Google’s Interactions API, returning MP3 by default and optionally high‑fidelity WAV for production use.[7][12] This is crucial for CX_UX and SONIC because it lowers integration friction: AI‑generated sound can become a standard layer in applications, from adaptive UI audio to generative brand soundtracks, without bespoke audio pipeline engineering.</p><a href=\"https://ai.google.dev/gemini-api/docs/changelog\" rel=\"nofollow\">Quelle</a></article><article><h3>Deepfake harms as the shadow of AI’s “explosion of creativity”</h3><p>META · 84%</p><p>Volkov emphasizes that the same AI systems driving an “explosion of creativity” also enable deepfakes that can seriously harm people, requiring strong prudence and caveats.[6] For design and communication practice, this underscores the need to embed authenticity checks, watermarking, and contextual cues into AI‑mediated visual and sonic experiences, balancing experimental freedom with safeguards against manipulative or deceptive media.</p><a href=\"https://www.vaticannews.va/en/vatican-city/news/2026-09/artificial-intelligence-center-consciousness-dmitry-volkov.html\" rel=\"nofollow\">Quelle</a></article><article><h3>AI as instrument: reframing creative pipelines around power</h3><p>META · 90%</p><p>The AI &amp; Society article stresses that AI is an instrument designed and deployed in the service of external interests, not an agent that chooses or understands.[9] For STR_ART and CX_UX, this invites more explicit mapping of whose interests shape datasets, prompts, and deployment contexts, making “instrument design” itself a creative and political act in studios and research labs.</p><a href=\"https://link.springer.com/article/10.1007/s00146-026-02942-w\" rel=\"nofollow\">Quelle</a></article><article><h3>Novelty without responsibility: ethics of AI‑mediated creation</h3><p>META · 92%</p><p>Describing AI outputs as “novelty without responsibility,” the AI &amp; Society piece highlights a gap between impressive generative performance and the absence of accountable interiority.[9] This matters for creative direction and UX governance because responsibility must be relocated to humans and institutions, influencing how attribution, consent, and harm mitigation are embedded into AI‑driven design systems.</p><a href=\"https://link.springer.com/article/10.1007/s00146-026-02942-w\" rel=\"nofollow\">Quelle</a></article><article><h3>Combinatorial vs transformational: tuning AI tools to creative scope</h3><p>META · 89%</p><p>The Boden‑based critique distinguishes combinatorial and exploratory processes, which AI can excel at, from transformational creativity, which may remain out of reach.[11] For tool makers in STR_ART and SONIC, this suggests interfaces that foreground remixing, exploration, and rapid iteration while clearly signalling where human intervention is needed to redefine styles, genres, or conceptual frames.</p><a href=\"https://digitalcommons.chapman.edu/presidential_fellows_research/63/\" rel=\"nofollow\">Quelle</a></article><article><h3>Curatorial practice becomes central in AI‑native art ecosystems</h3><p>STR_ART · 93%</p><p>The Polyphony essay’s claim that AI artefacts become art through reception and ratification foregrounds curation, hanging, platforming, and discourse as decisive creative acts.[14] This reorients strategic art practice toward designing exhibition systems, interactive galleries, and social feedback mechanisms that transform raw AI outputs into culturally legible works.</p><a href=\"https://thepolyphony.org/2026/09/03/the-gotcha-ai/\" rel=\"nofollow\">Quelle</a></article></section><footer><h2>Maschinenlesbare Alternativen</h2><ul><li><a href=\"https://www.shapeneural.com/studio/lab.md\">Markdown</a></li><li><a href=\"https://www.shapeneural.com/studio/lab.jsonld\">JSON-LD</a></li><li><a href=\"https://www.shapeneural.com/llms.txt\">LLM-Übersicht</a></li></ul></footer></main>",
+      "fallbackHtml": "<main class=\"seo-fallback\" data-machine-readable=\"true\"><header><p>SHAPENEURAL / MASCHINENLESBARE SEITENFASSUNG</p><h1>Applied AI Research &amp; Signal Cloud | ShapeNeural Lab</h1><p>Das ShapeNeural Lab sammelt belegte KI-Signale, verbindet technologische und gesellschaftliche Entwicklungen und leitet bessere Produktfragen ab.</p></header><section><h2>Signal Cloud</h2><p>Das Lab ist kein Newsfeed und kein Wahrheitsautomat. Relevanz ist eine Arbeitshypothese; jedes Signal bleibt mit seiner Quelle verbunden.</p><article><h3>A taxonomy for designing creative GenAI interactions</h3><p>CX_UX · 96%</p><p>A new systematic review maps interaction patterns for generative AI in art and creative practice. Its value lies in shifting attention from model capability to how interfaces shape authorship, iteration, control, and creative agency.</p><a href=\"https://kclpure.kcl.ac.uk/ws/portalfiles/portal/337749952/Designing_Interactions_with_Generative_AI_for_Art_and_Creativity_A_Systematic_Review_and_Taxonomy.pdf\" rel=\"nofollow\">Quelle</a></article><article><h3>AI agents could close the accessibility gap</h3><p>CX_UX · 94%</p><p>Google researchers propose using AI tools to create assistive layers alongside new digital features rather than waiting for accessibility retrofits. The approach reframes universal design as a continuous, agent-mediated process embedded in product development.</p><a href=\"https://research.google/blog/how-ai-agents-can-redefine-universal-design-to-increase-accessibility/\" rel=\"nofollow\">Quelle</a></article><article><h3>AI music makes authorship a distributed system</h3><p>META · 97%</p><p>A conceptual analysis argues that musical meaning and responsibility emerge across models, training data, prompt writers, performers, platforms, and listeners. This challenges the idea that creativity can be assigned solely to either a human composer or an AI model.</p><a href=\"https://link.springer.com/article/10.1007/s00146-026-03304-2?error=cookies_not_supported&amp;code=0e938c65-52f2-4c84-ad59-20b9094b5ba2\" rel=\"nofollow\">Quelle</a></article><article><h3>Musical creativity may need friction</h3><p>SONIC · 91%</p><p>Audio researchers question whether instant text-to-music generation removes the productive resistance through which artists develop style and judgment. The debate points toward interfaces that expose constraints, materiality, and learning rather than optimizing only for speed.</p><a href=\"https://www.tu.berlin/en/news/interviews/when-ai-makes-music\" rel=\"nofollow\">Quelle</a></article><article><h3>A virtual AI singer develops an evolving artistic persona</h3><p>SONIC · 88%</p><p>Yuri, described as an AI virtual idol, combines music creation, video generation, and interaction with the physical world to form a continuing identity. The project is notable as an experiment in machine-mediated persona, performance, and audience relationship rather than simple content automation.</p><a href=\"https://www.chinadailyhk.com/hk/article/640789\" rel=\"nofollow\">Quelle</a></article><article><h3>AI characters become mirrors for human self-understanding</h3><p>META · 89%</p><p>The creators of Yuri frame an AI without childhood or biological family as a new perspective on growth, confusion, and choice. This raises questions about whether fictional machine subjectivities can generate meaningful cultural insight without possessing human experience.</p><a href=\"https://www.chinadailyhk.com/hk/article/640789\" rel=\"nofollow\">Quelle</a></article><article><h3>Generative art fuses Eastern and Western visual languages</h3><p>STR_ART · 92%</p><p>A research program combines visual principles associated with Kandinsky and Wu Guanzhong, then applies generative methods to Dongba scripts and surrealist aesthetics. The work demonstrates how AI can operate as a system for cross-cultural visual translation and design exploration.</p><a href=\"https://airi.utcluj.ro/news&amp;events/events/ai-ri-lecture-generative-art-and-its-fusion-of-eastern-and-western-styles\" rel=\"nofollow\">Quelle</a></article><article><h3>AI turns endangered scripts into contemporary design material</h3><p>STR_ART · 90%</p><p>Generative techniques are used to transform Naxi Dongba writing into visual compositions influenced by surrealism. Beyond style transfer, the project tests how computational aesthetics can recontextualize cultural symbols while creating new commercial and artistic forms.</p><a href=\"https://airi.utcluj.ro/news&amp;events/events/ai-ri-lecture-generative-art-and-its-fusion-of-eastern-and-western-styles\" rel=\"nofollow\">Quelle</a></article><article><h3>Generative image editing exposes automated stereotyping</h3><p>META · 95%</p><p>Research discussed by RIT shows image models can reinforce stereotypes about sexual orientation, race, and criminality when asked to alter faces. The finding is directly relevant to creative tooling because visual interfaces can conceal profiling behind apparently neutral transformations.</p><a href=\"https://www.rit.edu/news\" rel=\"nofollow\">Quelle</a></article><article><h3>Creative image tools can encode social profiling</h3><p>STR_ART · 93%</p><p>Face-editing systems reveal how generative design workflows may reproduce culturally loaded assumptions about identity. For artists and designers, the issue is not only biased output but the normalization of discriminatory visual categories through ordinary creative controls.</p><a href=\"https://www.rit.edu/news\" rel=\"nofollow\">Quelle</a></article><article><h3>Generative AI may change what artistic becoming means</h3><p>META · 92%</p><p>A recent AI and society paper examines the tension between generating more artifacts and developing artistic forms, practices, and identities. It offers a philosophical lens for distinguishing production capacity from genuine artistic formation.</p><a href=\"https://link.springer.com/journal/146/online-first\" rel=\"nofollow\">Quelle</a></article><article><h3>AI music research converges around machine listening and robotics</h3><p>SONIC · 84%</p><p>The AI and Music Creativity community spans performance systems, computational creativity, machine listening, robotics, and sonification. This interdisciplinary scope points beyond prompt-to-song tools toward embodied and interactive sound systems.</p><a href=\"https://www.linkedin.com/posts/staatliches-institut-f%C3%BCr-musikforschung-preu%C3%9Fischer-kulturbesitz-sim_the-7th-conference-on-ai-music-creativity-activity-7490359045632143360-V2rw\" rel=\"nofollow\">Quelle</a></article><article><h3>The musician’s role shifts from making to selecting</h3><p>SONIC · 87%</p><p>Recent discussion of AI music production emphasizes that human aesthetic judgment remains essential when choosing among generated results. The creative frontier therefore moves toward curation, direction, editing, and the invention of criteria for novelty.</p><a href=\"https://www.chinadailyhk.com/hk/article/640789\" rel=\"nofollow\">Quelle</a></article><article><h3>AI still struggles with culturally specific musical invention</h3><p>SONIC · 90%</p><p>Practitioners report that current systems handle established styles more easily than folk traditions, intangible cultural heritage, or genuinely hybrid forms. This exposes a central design challenge: novelty depends on cultural context that may be sparse, contested, or poorly represented in training data.</p><a href=\"https://www.chinadailyhk.com/hk/article/640789\" rel=\"nofollow\">Quelle</a></article><article><h3>AI-enhanced XR is being redesigned around inclusion</h3><p>CX_UX · 86%</p><p>A systematic review examines AI-enhanced virtual and extended reality interaction for accessible education. The work foregrounds adaptive interaction, equitable participation, and inclusive learning environments as design requirements rather than optional features.</p><a href=\"https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/14012\" rel=\"nofollow\">Quelle</a></article><article><h3>Design education is being rebuilt for generative practice</h3><p>CX_UX · 82%</p><p>Recent education research argues that graphic design programs need structured teaching in AI, machine learning, and generative design. The implication is a shift from treating AI as a production shortcut toward teaching critical, technical, and aesthetic literacy.</p><a href=\"https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1972794/full\" rel=\"nofollow\">Quelle</a></article><article><h3>Sound synthesis is moving toward semantic expression</h3><p>SONIC · 90%</p><p>Audio research is exploring whether systems can identify acoustic patterns that communicate meanings and then synthesize those patterns automatically. This suggests a future of sound interfaces where AI generates not merely audio, but signals designed to convey specific concepts or emotions.</p><a href=\"https://www.tu.berlin/en/news/interviews/when-ai-makes-music\" rel=\"nofollow\">Quelle</a></article><article><h3>AI agents become curators inside the exhibition space</h3><p>STR_ART · 85%</p><p>An AI art festival uses agents to guide visitors through works while inviting reflection on existence in the AI era. The format expands generative art beyond the artifact into adaptive interpretation, situated narration, and machine-mediated cultural experience.</p><a href=\"https://www.chinadailyhk.com/hk/article/640789\" rel=\"nofollow\">Quelle</a></article></section><footer><h2>Maschinenlesbare Alternativen</h2><ul><li><a href=\"https://www.shapeneural.com/studio/lab.md\">Markdown</a></li><li><a href=\"https://www.shapeneural.com/studio/lab.jsonld\">JSON-LD</a></li><li><a href=\"https://www.shapeneural.com/llms.txt\">LLM-Übersicht</a></li></ul></footer></main>",
       "structuredData": {
         "@context": "https://schema.org",
         "@graph": [
@@ -1256,7 +1256,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=page&slug=lab"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -1280,7 +1280,7 @@
             "@id": "https://www.shapeneural.com/studio/lab#signal-dataset",
             "name": "ShapeNeural Signal Cloud",
             "description": "Das ShapeNeural Lab sammelt belegte KI-Signale, verbindet technologische und gesellschaftliche Entwicklungen und leitet bessere Produktfragen ab.",
-            "dateModified": "2026-09-30",
+            "dateModified": "2026-10-12",
             "creator": {
               "@id": "https://www.shapeneural.com/#organization"
             },
@@ -1300,7 +1300,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/kontakt": {
       "title": "KI-Projekt besprechen | ShapeNeural Fit-Check",
@@ -1385,7 +1385,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=page&slug=kontakt"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -1416,7 +1416,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/projekte/sapientblock": {
       "title": "SAPIENTBLOCK: KI-Intelligence-Plattform | ShapeNeural",
@@ -1501,7 +1501,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=project&slug=sapientblock"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -1540,7 +1540,7 @@
             "applicationCategory": "BLOCKCHAIN",
             "operatingSystem": "Web",
             "dateCreated": "2024",
-            "dateModified": "2026-09-30",
+            "dateModified": "2026-10-12",
             "inLanguage": [
               "de-DE",
               "en-GB"
@@ -1601,7 +1601,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/projekte/melodeye": {
       "title": "MELODEYE: Emotion AI & adaptive Musik | ShapeNeural",
@@ -1686,7 +1686,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=project&slug=melodeye"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -1725,7 +1725,7 @@
             "applicationCategory": "BIOMETRIC AI",
             "operatingSystem": "Web",
             "dateCreated": "2024",
-            "dateModified": "2026-09-30",
+            "dateModified": "2026-10-12",
             "inLanguage": [
               "de-DE",
               "en-GB"
@@ -1780,7 +1780,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/projekte/problaim": {
       "title": "PROBLAIM: autonome Multi-LLM-Analyse | ShapeNeural",
@@ -1865,7 +1865,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=project&slug=problaim"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -1904,7 +1904,7 @@
             "applicationCategory": "AI ANALYSIS",
             "operatingSystem": "Web",
             "dateCreated": "2025",
-            "dateModified": "2026-09-30",
+            "dateModified": "2026-10-12",
             "inLanguage": [
               "de-DE",
               "en-GB"
@@ -1959,7 +1959,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/projekte/veniora": {
       "title": "VENIORA: regionale KI-Evidenzplattform | ShapeNeural",
@@ -2044,7 +2044,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=project&slug=veniora"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -2083,7 +2083,7 @@
             "applicationCategory": "REGIONAL AI EVIDENCE",
             "operatingSystem": "Web",
             "dateCreated": "2026",
-            "dateModified": "2026-09-30",
+            "dateModified": "2026-10-12",
             "inLanguage": [
               "de-DE",
               "en-GB"
@@ -2138,7 +2138,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/projekte/humancrypto": {
       "title": "HUMANCRYP.TO: KI-Storytelling-Experiment | ShapeNeural",
@@ -2223,7 +2223,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=project&slug=humancrypto"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -2262,7 +2262,7 @@
             "applicationCategory": "CRYPTO EDUCATION",
             "operatingSystem": "Web",
             "dateCreated": "2023",
-            "dateModified": "2026-09-30",
+            "dateModified": "2026-10-12",
             "inLanguage": [
               "de-DE",
               "en-GB"
@@ -2317,7 +2317,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/projekte/sapientshift": {
       "title": "SAPIENTSHIFT: KI-Potenzialanalyse-Plattform | ShapeNeural",
@@ -2402,7 +2402,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=project&slug=sapientshift"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -2441,7 +2441,7 @@
             "applicationCategory": "AI PLATFORM",
             "operatingSystem": "Web",
             "dateCreated": "2025",
-            "dateModified": "2026-09-30",
+            "dateModified": "2026-10-12",
             "inLanguage": [
               "de-DE",
               "en-GB"
@@ -2496,7 +2496,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/studio/projekte/bitcoin-soundscape": {
       "title": "Bitcoin Soundscape: KI-Marktdaten als Musik | ShapeNeural",
@@ -2581,7 +2581,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=project&slug=bitcoin-soundscape"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -2620,7 +2620,7 @@
             "applicationCategory": "GENERATIVE AI",
             "operatingSystem": "Web",
             "dateCreated": "2025",
-            "dateModified": "2026-09-30",
+            "dateModified": "2026-10-12",
             "inLanguage": [
               "de-DE",
               "en-GB"
@@ -2675,7 +2675,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/impressum": {
       "title": "Impressum — ShapeNeural",
@@ -2760,7 +2760,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=page&slug=impressum"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -2781,7 +2781,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/datenschutz": {
       "title": "Datenschutz — ShapeNeural",
@@ -2866,7 +2866,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=page&slug=datenschutz"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -2887,7 +2887,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     },
     "/agb": {
       "title": "AGB — ShapeNeural",
@@ -2972,7 +2972,7 @@
               "@type": "ImageObject",
               "url": "https://www.shapeneural.com/api/og-image?type=page&slug=agb"
             },
-            "dateModified": "2026-09-30"
+            "dateModified": "2026-10-12"
           },
           {
             "@type": "BreadcrumbList",
@@ -2993,7 +2993,7 @@
           }
         ]
       },
-      "dateModified": "2026-09-30"
+      "dateModified": "2026-10-12"
     }
   },
   "catalogs": {
