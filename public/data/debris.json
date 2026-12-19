@@ -1,66 +1,66 @@
 [
   {
-    "id": "echoes_music_deepfake_dataset",
-    "category": "SONIC",
-    "headline": "A new dataset targets the harder problem of detecting AI music fakes",
-    "summary": "The Echoes dataset is designed to improve music-deepfake detection by aligning examples semantically, addressing weaknesses in existing detectors. It matters to sound designers and musicians because trustworthy provenance and detection tools shape how synthetic audio can be shared and used.[5]",
-    "url": "https://www.cybersecurity.blog.aisec.fraunhofer.de/en/fake-sounds-real-risks-why-ai-music-detectors-often-fail-and-how-the-echoes-dataset-remedies-the-problem/",
+    "id": "graphic_designers_creative_roles",
+    "category": "STR_ART",
+    "headline": "Generative AI is reshaping what graphic designers do",
+    "summary": "A literature review examines how generative AI is changing designers’ roles in visual creation, evaluation, and creative decision-making. It frames AI not only as a production tool, but as a force reshaping design judgment and authorship.[1]",
+    "url": "https://d2aajrv7hou1it.cloudfront.net/proceedings/wicohai-26/126030347",
     "relevance": 88
   },
   {
-    "id": "ai_music_fake_detection_modeling",
-    "category": "SONIC",
-    "headline": "Researchers explore detecting fake music without modeling the real",
-    "summary": "A new extended abstract proposes one-class AI-music detection, framing the task around identifying synthetic or manipulated audio rather than exhaustively learning what authentic music sounds like. This perspective could influence future audio provenance tools and creative-platform moderation.[9]",
-    "url": "https://arxiv.org/list/eess.AS/current",
-    "relevance": 76
-  },
-  {
-    "id": "aria_structure_music_reasoning",
-    "category": "SONIC",
-    "headline": "Aria-Structure investigates structural reasoning in music AI",
-    "summary": "This research focuses on methods for AI systems to reason about musical structure, an important step beyond generating plausible sound fragments. Better structural understanding could support more intentional collaboration between composers and generative tools.[2]",
-    "url": "https://arxiv.org/list/cs.SD/current",
-    "relevance": 82
-  },
-  {
-    "id": "lycodec_high_bitrate_music",
-    "category": "SONIC",
-    "headline": "LyCodec scales neural codecs for high-bitrate music streaming",
-    "summary": "LyCodec explores coordinated band modeling to scale neural audio codecs for higher-bitrate music streaming. Improvements in audio representation can preserve more detail in AI-assisted production and delivery workflows.[2]",
-    "url": "https://arxiv.org/list/cs.SD/current",
-    "relevance": 67
-  },
-  {
-    "id": "human_creativity_artificial_creation",
-    "category": "META",
-    "headline": "A new philosophy study asks whether AI can be creative",
-    "summary": "Lindsay Brainard’s December 2026 study examines competing predictions about whether AI will expand or diminish human creativity, arguing that current models can produce valuable work without being genuinely creative. The distinction challenges designers to consider whether creative value depends on the artifact, the process, or human agency.[1]",
-    "url": "https://www.cambridge.org/us/universitypress/subjects/philosophy/philosophy-general-interest/human-creativity-and-artificial-creation?format=PB&isbn=9781009703925",
+    "id": "screenplay_to_image_framework",
+    "category": "STR_ART",
+    "headline": "Turning screenplays into prompts exposes a new design problem",
+    "summary": "This framework studies how film production designers translate screenplay meaning into prompts for AI-generated imagery. The work foregrounds the interpretive labor between narrative and image, a critical design step often hidden by generative tools.[6]",
+    "url": "https://d2aajrv7hou1it.cloudfront.net/proceedings/wicohai-26/126030345",
     "relevance": 91
   },
   {
-    "id": "authorship_in_ai_hyperreality",
-    "category": "META",
-    "headline": "AI hyperreality revives the question of who counts as an author",
-    "summary": "Tony Shenton’s essay examines how AI challenges ideas of authorship, authenticity, and creative value. For design and art practice, it reframes the debate from whether AI can make images to how human intention and attribution survive in synthetic culture.[4]",
-    "url": "https://pocketmags.com/philosophy-now-magazine/december-2026-january-2027/articles/ai-hyperreality-the-value-of-creativity",
-    "relevance": 85
+    "id": "macao_heritage_gan_patterns",
+    "category": "STR_ART",
+    "headline": "GANs rework Macao’s architectural pattern heritage",
+    "summary": "Researchers explore GANs as a way to adapt decorative patterns from Macao’s architectural heritage for contemporary design. The project makes generative design a tool for cultural continuity, while raising questions about how heritage should be transformed and represented.[4]",
+    "url": "https://upubjournals.com/tsshr/article/view/3047",
+    "relevance": 87
   },
   {
-    "id": "ai_art_ethics_uneasy_emotions",
-    "category": "META",
-    "headline": "AI art’s central problem may be ethical, not aesthetic",
-    "summary": "An essay in Philosophy Now considers AI art through ethics, aesthetics, and the unease it provokes, rather than treating technical capability as the whole debate. This lens is useful for creative teams weighing the meaning and consequences of adopting generative tools.[3]",
-    "url": "https://philosophynow.org/categories/Themed_Articles/AI_and_Creativity",
-    "relevance": 80
+    "id": "graphic_design_ai_education",
+    "category": "CX_UX",
+    "headline": "Design education shifts from software skills to creative problem-solving",
+    "summary": "A competency-based model considers how generative AI changes the transition from graphic design education to creative-industry work. It argues for preparing designers as strategic problem-solvers, not only skilled image-makers.[9]",
+    "url": "https://d2aajrv7hou1it.cloudfront.net/proceedings/wicohai-26/126030332",
+    "relevance": 79
   },
   {
-    "id": "authenticity_gap_ai_creativity",
+    "id": "lyria_four_song_planning",
+    "category": "SONIC",
+    "headline": "A music model sketches a song before generating its sound",
+    "summary": "Google DeepMind’s Lyria 4 reportedly plans a track before producing audio, with outputs ranging from 45 seconds to five minutes. A planning-first workflow could give creators more structure to steer, though the available report offers limited detail about the model’s controls.[2]",
+    "url": "https://realpython.com/ai-news-weekly-2026-12-18/",
+    "relevance": 86
+  },
+  {
+    "id": "ai_models_music_perception",
+    "category": "SONIC",
+    "headline": "A study tests whether AI can actually hear musical traits",
+    "summary": "A reported study evaluates how well four AI models recognize characteristics of live music, challenging assumptions that music-generation ability implies musical understanding. The distinction matters for creative tools that claim to analyze, describe, or respond to sound.[3]",
+    "url": "https://www.techradar.com/audio/audio-streaming/new-study-proves-that-ai-models-are-still-terrible-at-identifying-just-about-anything-to-do-with-music-and-some-of-the-results-are-hilarious",
+    "relevance": 84
+  },
+  {
+    "id": "ai_music_listening_paradox",
     "category": "META",
-    "headline": "Research measures the authenticity gap in generative creativity",
-    "summary": "A study evaluates generative AI using originality, effectiveness, aesthetics, and authenticity, finding that human creativity cannot be replicated by AI under its framework. The analysis offers designers a more nuanced way to discuss AI’s role in creative work than output quality alone.[7]",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2713374526000130",
-    "relevance": 83
+    "headline": "Why listeners may enjoy AI music they say they dislike",
+    "summary": "An experiment with 367 participants explored the gap between stated opposition to AI-generated music and enjoyment of an AI-made R&B track. The findings point to a tension between beliefs about authorship and the immediate experience of listening.[5]",
+    "url": "https://doi.org/10.64628/AAI.xsfc59f4g",
+    "relevance": 89
+  },
+  {
+    "id": "ai_art_cross_cultural_practice",
+    "category": "STR_ART",
+    "headline": "AI art meets traditional craft and cross-cultural practice",
+    "summary": "An international academic gathering showcased work connecting AI art with digital inheritance of traditional crafts and cross-cultural artistic innovation. The intersection is compelling because it treats generative systems as part of cultural translation, not simply image production.[10]",
+    "url": "https://news.marketersmedia.com/2026-china-asean-international-academic-conference-on-artificial-intelligence-art-held-in-chengdu/89213548",
+    "relevance": 76
   }
 ]
