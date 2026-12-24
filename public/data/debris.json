@@ -1,66 +1,66 @@
 [
   {
-    "id": "graphic_designers_creative_roles",
-    "category": "STR_ART",
-    "headline": "Generative AI is reshaping what graphic designers do",
-    "summary": "A literature review examines how generative AI is changing designers’ roles in visual creation, evaluation, and creative decision-making. It frames AI not only as a production tool, but as a force reshaping design judgment and authorship.[1]",
-    "url": "https://d2aajrv7hou1it.cloudfront.net/proceedings/wicohai-26/126030347",
+    "id": "parametric_affect_music",
+    "category": "SONIC",
+    "headline": "Testing Whether Generative Music Can Convey Emotion",
+    "summary": "A listener study examines how pitch and tempo shape perceptions of happy and sad AI-generated music. Its findings can help designers build more intentional emotional controls into generative audio experiences.[1]",
+    "url": "https://dl.acm.org/doi/10.1145/3798063.3837171",
     "relevance": 88
   },
   {
-    "id": "screenplay_to_image_framework",
-    "category": "STR_ART",
-    "headline": "Turning screenplays into prompts exposes a new design problem",
-    "summary": "This framework studies how film production designers translate screenplay meaning into prompts for AI-generated imagery. The work foregrounds the interpretive labor between narrative and image, a critical design step often hidden by generative tools.[6]",
-    "url": "https://d2aajrv7hou1it.cloudfront.net/proceedings/wicohai-26/126030345",
+    "id": "blind_guitar_effect_cloning",
+    "category": "SONIC",
+    "headline": "A Model Learns Guitar Effects from Reference Audio",
+    "summary": "This research uses hyper-networks to recreate reverb, delay, and distortion from example recordings without pretraining. It points toward audio tools that let musicians capture and reshape a sound by demonstration rather than technical parameter tuning.[3]",
+    "url": "https://arxiv.org/abs/2612.34637v2",
     "relevance": 91
   },
   {
-    "id": "macao_heritage_gan_patterns",
-    "category": "STR_ART",
-    "headline": "GANs rework Macao’s architectural pattern heritage",
-    "summary": "Researchers explore GANs as a way to adapt decorative patterns from Macao’s architectural heritage for contemporary design. The project makes generative design a tool for cultural continuity, while raising questions about how heritage should be transformed and represented.[4]",
-    "url": "https://upubjournals.com/tsshr/article/view/3047",
-    "relevance": 87
-  },
-  {
-    "id": "graphic_design_ai_education",
-    "category": "CX_UX",
-    "headline": "Design education shifts from software skills to creative problem-solving",
-    "summary": "A competency-based model considers how generative AI changes the transition from graphic design education to creative-industry work. It argues for preparing designers as strategic problem-solvers, not only skilled image-makers.[9]",
-    "url": "https://d2aajrv7hou1it.cloudfront.net/proceedings/wicohai-26/126030332",
-    "relevance": 79
-  },
-  {
-    "id": "lyria_four_song_planning",
+    "id": "interstem_music_generation_separation",
     "category": "SONIC",
-    "headline": "A music model sketches a song before generating its sound",
-    "summary": "Google DeepMind’s Lyria 4 reportedly plans a track before producing audio, with outputs ranging from 45 seconds to five minutes. A planning-first workflow could give creators more structure to steer, though the available report offers limited detail about the model’s controls.[2]",
-    "url": "https://realpython.com/ai-news-weekly-2026-12-18/",
+    "headline": "One Model Generates Music and Separates Its Stems",
+    "summary": "InterStem explores joint modeling for music generation and source separation. A shared workflow could make generated compositions more editable, giving creators direct access to constituent parts instead of treating output as a finished audio file.[4]",
+    "url": "https://arxiv.org/abs/2612.37562",
+    "relevance": 90
+  },
+  {
+    "id": "ai_music_detector_file_invariance",
+    "category": "META",
+    "headline": "AI-Music Detectors Can React to File Format Changes",
+    "summary": "An audit reports that changing a file's length or format shifted the flag rate of 13 AI-music detectors by more than ten percentage points. The result raises questions about how platforms label creative work and how reliable those labels are in practice.[7]",
+    "url": "https://arxiv.org/abs/2612.33975v1",
+    "relevance": 94
+  },
+  {
+    "id": "simap_instrument_dataset",
+    "category": "SONIC",
+    "headline": "A Vast Instrument Library Opens New Paths for Sound Models",
+    "summary": "SIMAP introduces nearly 97,500 sample-based, MIDI-controlled instruments with labels and a fast synthesis interface. The dataset could support richer instrument recognition and give sound designers a broader foundation for AI-assisted timbre exploration.[8]",
+    "url": "https://arxiv.org/abs/2612.37858",
     "relevance": 86
   },
   {
-    "id": "ai_models_music_perception",
+    "id": "musicmorpher_style_tokens",
     "category": "SONIC",
-    "headline": "A study tests whether AI can actually hear musical traits",
-    "summary": "A reported study evaluates how well four AI models recognize characteristics of live music, challenging assumptions that music-generation ability implies musical understanding. The distinction matters for creative tools that claim to analyze, describe, or respond to sound.[3]",
-    "url": "https://www.techradar.com/audio/audio-streaming/new-study-proves-that-ai-models-are-still-terrible-at-identifying-just-about-anything-to-do-with-music-and-some-of-the-results-are-hilarious",
-    "relevance": 84
-  },
-  {
-    "id": "ai_music_listening_paradox",
-    "category": "META",
-    "headline": "Why listeners may enjoy AI music they say they dislike",
-    "summary": "An experiment with 367 participants explored the gap between stated opposition to AI-generated music and enjoyment of an AI-made R&B track. The findings point to a tension between beliefs about authorship and the immediate experience of listening.[5]",
-    "url": "https://doi.org/10.64628/AAI.xsfc59f4g",
+    "headline": "Steer a Song Along a Continuous Style-Morphing Path",
+    "summary": "MusicMorpher generates instruction-conditioned transitions between a source and target musical style, with controls for edit strength. This approach treats transformation as a continuum, offering creators finer expressive control than a single before-and-after conversion.[9]",
+    "url": "https://arxiv.org/abs/2612.35949v1",
     "relevance": 89
   },
   {
-    "id": "ai_art_cross_cultural_practice",
-    "category": "STR_ART",
-    "headline": "AI art meets traditional craft and cross-cultural practice",
-    "summary": "An international academic gathering showcased work connecting AI art with digital inheritance of traditional crafts and cross-cultural artistic innovation. The intersection is compelling because it treats generative systems as part of cultural translation, not simply image production.[10]",
-    "url": "https://news.marketersmedia.com/2026-china-asean-international-academic-conference-on-artificial-intelligence-art-held-in-chengdu/89213548",
-    "relevance": 76
+    "id": "musegran_long_form_control",
+    "category": "SONIC",
+    "headline": "Fine-Grained Controls for Long-Form AI Music",
+    "summary": "MuseGran explores multi-scale conditioning for instrumental compositions up to three minutes long. Its focus on combining broad direction with temporal detail addresses a central design challenge: making generated music both coherent over time and responsive to specific creative intent.[6]",
+    "url": "https://arxiv.org/abs/2612.34273",
+    "relevance": 87
+  },
+  {
+    "id": "motivically_recurrent_music",
+    "category": "SONIC",
+    "headline": "Studying How Motifs Recur in AI-Generated Music",
+    "summary": "A recent preprint investigates the emergence and amplification of recurring motifs in self-supervised full-length music generation. Understanding whether models develop musical callbacks can inform tools that support composition and structure, not merely sound generation.[10]",
+    "url": "https://arxiv.org/list/cs.SD/recent?skip=50&show=25",
+    "relevance": 84
   }
 ]
