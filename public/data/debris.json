@@ -1,66 +1,82 @@
 [
   {
-    "id": "parametric_affect_music",
+    "id": "aumet_soundscape_collaboration",
     "category": "SONIC",
-    "headline": "Testing Whether Generative Music Can Convey Emotion",
-    "summary": "A listener study examines how pitch and tempo shape perceptions of happy and sad AI-generated music. Its findings can help designers build more intentional emotional controls into generative audio experiences.[1]",
-    "url": "https://dl.acm.org/doi/10.1145/3798063.3837171",
+    "headline": "Audio metaphors give novice designers a new route into soundscapes",
+    "summary": "A study evaluates AuMe, an AI-assisted soundscape system that turns audio metaphors into sound-design material. It matters because metaphor can make generative audio more accessible while keeping human interpretation central.",
+    "url": "https://zenodo.org/records/25643115",
     "relevance": 88
   },
   {
-    "id": "blind_guitar_effect_cloning",
+    "id": "ai_music_label_listening_study",
+    "category": "META",
+    "headline": "A minute of listening can shift reactions to AI-made music",
+    "summary": "A study of 367 listeners found that people told a track was AI-generated rated it about as highly as those given a human attribution after listening. The result highlights how framing and labels shape judgments of creative work, sometimes more than the listening experience itself.",
+    "url": "https://muzer.ai/news/ai-music-study-listeners-hate-it-until-they-press-play-dayton",
+    "relevance": 82
+  },
+  {
+    "id": "musical_interpretation_in_model_features",
     "category": "SONIC",
-    "headline": "A Model Learns Guitar Effects from Reference Audio",
-    "summary": "This research uses hyper-networks to recreate reverb, delay, and distortion from example recordings without pretraining. It points toward audio tools that let musicians capture and reshape a sound by demonstration rather than technical parameter tuning.[3]",
-    "url": "https://arxiv.org/abs/2612.34637v2",
+    "headline": "Researchers uncover interpretable musical ideas inside generative models",
+    "summary": "A study uses sparse autoencoders to identify features associated with musical interpretation across jazz, classical, and pop examples. Recovering and steering such features could offer creators more meaningful controls than prompt-only music generation.",
+    "url": "https://syncai.news/article/dual-contrastive-sparse-autoencoders-reveal-features-of-musical-interpretation-4b85ca",
     "relevance": 91
   },
   {
-    "id": "interstem_music_generation_separation",
-    "category": "SONIC",
-    "headline": "One Model Generates Music and Separates Its Stems",
-    "summary": "InterStem explores joint modeling for music generation and source separation. A shared workflow could make generated compositions more editable, giving creators direct access to constituent parts instead of treating output as a finished audio file.[4]",
-    "url": "https://arxiv.org/abs/2612.37562",
-    "relevance": 90
+    "id": "ai_agents_drive_3d_toolchain",
+    "category": "STR_ART",
+    "headline": "AI agents take on an end-to-end 3D filmmaking pipeline",
+    "summary": "A reported short film combines AI-generated visuals, modeling, reference imagery, and textures in a Blender workflow. The experiment points toward a new creative role for artists: directing and editing coordinated tools rather than producing every asset by hand.",
+    "url": "https://studios.greatcreations.art/daily-design/editions/2026-12-25/noon.html",
+    "relevance": 79
   },
   {
-    "id": "ai_music_detector_file_invariance",
-    "category": "META",
-    "headline": "AI-Music Detectors Can React to File Format Changes",
-    "summary": "An audit reports that changing a file's length or format shifted the flag rate of 13 AI-music detectors by more than ten percentage points. The result raises questions about how platforms label creative work and how reliable those labels are in practice.[7]",
-    "url": "https://arxiv.org/abs/2612.33975v1",
-    "relevance": 94
+    "id": "gothic_art_deco_ai_film",
+    "category": "STR_ART",
+    "headline": "A Gothic Art Deco city becomes a nine-shot AI-assisted film",
+    "summary": "A creator assembled a short winter film using AI for visuals, 3D modeling, references, and textures, then rendered the sequence in Blender Cycles. The project is a useful case study in how distinct generative systems can contribute to one coherent visual direction.",
+    "url": "https://studios.greatcreations.art/daily-design/reports/2026-12-25/best.html",
+    "relevance": 76
   },
   {
-    "id": "simap_instrument_dataset",
-    "category": "SONIC",
-    "headline": "A Vast Instrument Library Opens New Paths for Sound Models",
-    "summary": "SIMAP introduces nearly 97,500 sample-based, MIDI-controlled instruments with labels and a fast synthesis interface. The dataset could support richer instrument recognition and give sound designers a broader foundation for AI-assisted timbre exploration.[8]",
-    "url": "https://arxiv.org/abs/2612.37858",
-    "relevance": 86
+    "id": "spinning_pixel_art_3d",
+    "category": "STR_ART",
+    "headline": "A real 3D object becomes a rotatable pixel-art scene",
+    "summary": "The Dotta experiments project builds a 3D model, checks it from multiple viewpoints, and renders it as pixel art in the browser. Combining spatial modeling with a deliberately constrained visual style offers a fresh direction for generative illustration and interactive design.",
+    "url": "https://fervorcreativeai.com/briefings/2026-12-25-0507/",
+    "relevance": 78
   },
   {
-    "id": "musicmorpher_style_tokens",
-    "category": "SONIC",
-    "headline": "Steer a Song Along a Continuous Style-Morphing Path",
-    "summary": "MusicMorpher generates instruction-conditioned transitions between a source and target musical style, with controls for edit strength. This approach treats transformation as a continuum, offering creators finer expressive control than a single before-and-after conversion.[9]",
-    "url": "https://arxiv.org/abs/2612.35949v1",
-    "relevance": 89
+    "id": "squirrel_film_pure_code",
+    "category": "STR_ART",
+    "headline": "A squirrel’s-eye film explores animation made entirely from code",
+    "summary": "A weekly creative roundup highlights a film built through code that imagines a forest from a squirrel’s perspective. Its unusual viewpoint and computational construction make it a promising example of AI-era experimentation beyond conventional image generation.",
+    "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-25",
+    "relevance": 67
   },
   {
-    "id": "musegran_long_form_control",
-    "category": "SONIC",
-    "headline": "Fine-Grained Controls for Long-Form AI Music",
-    "summary": "MuseGran explores multi-scale conditioning for instrumental compositions up to three minutes long. Its focus on combining broad direction with temporal detail addresses a central design challenge: making generated music both coherent over time and responsive to specific creative intent.[6]",
-    "url": "https://arxiv.org/abs/2612.34273",
-    "relevance": 87
+    "id": "berlin_wall_reconstruction",
+    "category": "STR_ART",
+    "headline": "Hundreds of photographs help reconstruct kilometers of the Berlin Wall",
+    "summary": "A creative project uses 906 photographs to rebuild a long stretch of the Berlin Wall. It shows how computational reconstruction can turn dispersed visual records into a navigable historical artifact, with implications for digital heritage and public-facing design.",
+    "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-25",
+    "relevance": 72
   },
   {
-    "id": "motivically_recurrent_music",
-    "category": "SONIC",
-    "headline": "Studying How Motifs Recur in AI-Generated Music",
-    "summary": "A recent preprint investigates the emergence and amplification of recurring motifs in self-supervised full-length music generation. Understanding whether models develop musical callbacks can inform tools that support composition and structure, not merely sound generation.[10]",
-    "url": "https://arxiv.org/list/cs.SD/recent?skip=50&show=25",
-    "relevance": 84
+    "id": "sound_to_typeface",
+    "category": "CX_UX",
+    "headline": "A typeface makes pronunciation visible through design",
+    "summary": "A design roundup features a font concept that teaches English pronunciation by visualizing sounds. It connects language learning, typography, and accessible interaction, suggesting ways generative design can make abstract audio information easier to grasp.",
+    "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-25",
+    "relevance": 64
+  },
+  {
+    "id": "ai_cgi_workflows_creative_direction",
+    "category": "STR_ART",
+    "headline": "Creators hand more CGI tasks to coordinated AI workflows",
+    "summary": "A daily design report describes makers delegating parts of CGI production through connected AI tools, from scene creation to assets. This shifts the design question from whether a model can make an image to how creative intent survives across a multi-step pipeline.",
+    "url": "https://studios.greatcreations.art/daily-design/reports/2026-12-25/best.html",
+    "relevance": 73
   }
 ]
